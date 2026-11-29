@@ -1,28 +1,50 @@
 {
  "alienpredator": [
   {
-   "key": "movie:19279",
+   "key": "movie:25642",
    "signals": "title",
-   "title": "Alien Agent (2007)"
+   "title": "Ben 10: Alien Swarm (2009)"
+  },
+  {
+   "key": "movie:16634",
+   "signals": "title",
+   "title": "Alien Trespass (2009)"
   },
   {
    "key": "movie:13954",
    "signals": "title",
    "title": "Alien Raiders (2008)"
+  },
+  {
+   "key": "movie:67317",
+   "signals": "title",
+   "title": "Dr. Alien (1989)"
+  }
+ ],
+ "batman": [
+  {
+   "key": "movie:21466",
+   "signals": "title",
+   "title": "Mera Naam Joker (1970)"
   }
  ],
  "godzillakong": [
   {
-   "key": "movie:75227",
+   "key": "movie:2984",
    "signals": "title",
-   "title": "Curling King (2011)"
+   "title": "A Countess from Hong Kong (1967)"
+  },
+  {
+   "key": "movie:21990",
+   "signals": "title",
+   "title": "The Man from Hong Kong (1975)"
   }
  ],
  "indiana": [
   {
-   "key": "movie:222054",
+   "key": "movie:222037",
    "signals": "title",
-   "title": "The Adventures of Young Indiana Jones: Attack of the Hawkmen (1995)"
+   "title": "The Adventures of Young Indiana Jones: My First Adventure (2000)"
   }
  ],
  "jurassic": [
@@ -30,6 +52,23 @@
    "key": "movie:848278",
    "signals": "title",
    "title": "Jurassic Hunt (2021)"
+  },
+  {
+   "key": "movie:540247",
+   "signals": "title",
+   "title": "Jurassic Galaxy (2018)"
+  },
+  {
+   "key": "movie:120846",
+   "signals": "title",
+   "title": "Jurassic Shark (2012)"
+  }
+ ],
+ "spiderman": [
+  {
+   "key": "tv:39026",
+   "signals": "title",
+   "title": "Wild Arms: Twilight Venom (1999)"
   }
  ],
  "starwars": [
@@ -37,6 +76,25 @@
    "key": "tv:61513",
    "signals": "title",
    "title": "LEGO Star Wars: The Yoda Chronicles (2013)"
+  }
+ ],
+ "transformers": [
+  {
+   "key": "tv:19237",
+   "signals": "title",
+   "title": "Transformers: The Headmasters (1987)"
+  },
+  {
+   "key": "tv:20469",
+   "signals": "title",
+   "title": "Transformers: Robots in Disguise (2000)"
+  }
+ ],
+ "xmen": [
+  {
+   "key": "tv:117657",
+   "signals": "title",
+   "title": "Astonishing X-Men (2009)"
   }
  ]
 }

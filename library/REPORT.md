@@ -1,4 +1,4 @@
-# Library report — 2026-11-22
+# Library report — 2026-11-29
 
 648 catalogs
 
@@ -190,11 +190,11 @@
 - Jake Gyllenhaal: Essential Films 44; Top Rated 38; Latest 44
 - Cillian Murphy: Essential Films 40; Top Rated 30; Latest 40; Series 2
 - Mads Mikkelsen: Essential Films 45; Top Rated 32; Latest 45; Series 2
-- Willem Dafoe: Essential Films 100; Top Rated 76; Latest 100
+- Willem Dafoe: Essential Films 100; Top Rated 75; Latest 100
 - Christoph Waltz: Essential Films 32; Top Rated 25; Latest 32; Series 3
 - Philip Seymour Hoffman: Essential Films 49; Top Rated 40; Latest 49
 - Bryan Cranston: Essential Films 42; Top Rated 30; Latest 42; Series 10
-- Edward Norton: Essential Films 32; Top Rated 32; Latest 32
+- Edward Norton: Essential Films 33; Top Rated 33; Latest 33
 - Al Pacino: Essential Films 63; Top Rated 46; Latest 63; Series 3
 - Robert De Niro: Essential Films 100; Top Rated 84; Latest 100; Series 3
 - Denzel Washington: Essential Films 54; Top Rated 46; Latest 54
@@ -246,9 +246,9 @@
 - Austin Butler: Essential Films 13; Top Rated 12; Latest 13; Series 7
 - Alfred Hitchcock: Best Of 44; Recent 61; Series 6
 - Stanley Kubrick: Best Of 16; Recent 16
-- Christopher Nolan: Best Of 14; Recent 18
+- Christopher Nolan: Best Of 14; Recent 17
 - Martin Scorsese: Best Of 33; Recent 54; Series 3
-- Quentin Tarantino: Best Of 14; Recent 15; Series 3
+- Quentin Tarantino: Best Of 14; Recent 14; Series 3
 - Denis Villeneuve: Best Of 12; Recent 16
 - David Fincher: Best Of 12; Recent 19; Series 3
 - Steven Spielberg: Best Of 35; Recent 42; Series 10
@@ -286,11 +286,21 @@
 - Billy Wilder: Best Of 24; Recent 27
 
 ## Candidates (one signal — approve or reject)
+- Batman & Gotham → Mera Naam Joker (1970) `movie:21466` [title]
+- Spider-Verse → Wild Arms: Twilight Venom (1999) `tv:39026` [title]
+- X-Men & Mutants → Astonishing X-Men (2009) `tv:117657` [title]
 - Star Wars → LEGO Star Wars: The Yoda Chronicles (2013) `tv:61513` [title]
-- Godzilla & Kong → Curling King (2011) `movie:75227` [title]
-- Alien & Predator → Alien Agent (2007) `movie:19279` [title]
+- Godzilla & Kong → A Countess from Hong Kong (1967) `movie:2984` [title]
+- Godzilla & Kong → The Man from Hong Kong (1975) `movie:21990` [title]
+- Alien & Predator → Ben 10: Alien Swarm (2009) `movie:25642` [title]
+- Alien & Predator → Alien Trespass (2009) `movie:16634` [title]
 - Alien & Predator → Alien Raiders (2008) `movie:13954` [title]
+- Alien & Predator → Dr. Alien (1989) `movie:67317` [title]
 - Jurassic Park → Jurassic Hunt (2021) `movie:848278` [title]
-- Indiana Jones → The Adventures of Young Indiana Jones: Attack of the Hawkmen (1995) `movie:222054` [title]
+- Jurassic Park → Jurassic Galaxy (2018) `movie:540247` [title]
+- Jurassic Park → Jurassic Shark (2012) `movie:120846` [title]
+- Transformers → Transformers: The Headmasters (1987) `tv:19237` [title]
+- Transformers → Transformers: Robots in Disguise (2000) `tv:20469` [title]
+- Indiana Jones → The Adventures of Young Indiana Jones: My First Adventure (2000) `movie:222037` [title]
 
 ## Log
