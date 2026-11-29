@@ -1,4 +1,4 @@
-# Spotlight status — 2026-11-28
+# Spotlight status — 2026-11-29
 
 Next rotation (all rotating cards): **2026-12-07**
 Next Cultural Pulse theme starts: **2026-12-01**
@@ -16,7 +16,7 @@ Next Cultural Pulse theme starts: **2026-12-01**
 | The Cultural Pulse | Family Gatherings | 100 | 55 |  |
 | Fresh Out of Theaters | daily | 50 | 23 |  |
 | Box Office Champions | daily | 38 | 100 |  |
-| Certified Fresh & Must-See | daily | 57 | 53 |  |
+| Certified Fresh & Must-See | daily | 57 | 51 |  |
 
 ## Notes
 - **The Headliner**: TMDB person 88124 Jesse Plemons (Acting)
