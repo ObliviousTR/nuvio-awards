@@ -1,0 +1,77 @@
+{
+ "date": "2026-11-30",
+ "picks": [
+  {
+   "id": "trending-movies",
+   "kind": "movie",
+   "tmdb": 1003596,
+   "title": "Avengers: Doomsday",
+   "subtitle": "#1 THIS WEEK  \u00b7  AVENGERS: DOOMSDAY",
+   "backdrop": "/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+  },
+  {
+   "id": "trending-series",
+   "kind": "tv",
+   "tmdb": 171802,
+   "title": "Blade Runner 2099",
+   "subtitle": "#1 THIS WEEK  \u00b7  BLADE RUNNER 2099",
+   "backdrop": "/uOlIq21Rx0Sl7y39b1znTfQYGb7.jpg"
+  },
+  {
+   "id": "new-movies",
+   "kind": "movie",
+   "tmdb": 1300968,
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "subtitle": "NEW RELEASE  \u00b7  THE HUNGER GAMES: SUNRISE ON THE REAPING",
+   "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+  },
+  {
+   "id": "new-series",
+   "kind": "tv",
+   "tmdb": 291507,
+   "title": "The Body",
+   "subtitle": "NEW THIS SEASON  \u00b7  THE BODY",
+   "backdrop": "/9QikZzqqx85hKElvGwCiw5EJoEe.jpg"
+  },
+  {
+   "id": "box-office",
+   "kind": "movie",
+   "tmdb": 969681,
+   "title": "Spider-Man: Brand New Day",
+   "subtitle": "#1 OF THE YEAR  \u00b7  SPIDER-MAN: BRAND NEW DAY",
+   "backdrop": "/sYsaVy047cfGTLMfcRihee3ShnM.jpg"
+  },
+  {
+   "id": "certified",
+   "kind": "movie",
+   "tmdb": 1368337,
+   "title": "The Odyssey",
+   "subtitle": "CRITICS' PICK  \u00b7  THE ODYSSEY",
+   "backdrop": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg"
+  },
+  {
+   "id": "hidden-gems",
+   "kind": "movie",
+   "tmdb": 220289,
+   "title": "Coherence",
+   "subtitle": "UNDERRATED FILMS WORTH DISCOVERING",
+   "backdrop": "/utghtkDDOhwEDS7r9hhRhn7Wneg.jpg"
+  },
+  {
+   "id": "prestige",
+   "kind": "movie",
+   "tmdb": 545611,
+   "title": "Everything Everywhere All at Once",
+   "subtitle": "AWARD WINNERS & CRITICS' FAVOURITES",
+   "backdrop": "/xYxLYHnGXhgWyoHvXjpRLSuJ2LW.jpg"
+  },
+  {
+   "id": "top-rated",
+   "kind": "movie",
+   "tmdb": 389,
+   "title": "12 Angry Men",
+   "subtitle": "THE GREATEST FILMS EVER MADE",
+   "backdrop": "/qqHQsStV6exghCM7zbObuYBiYxw.jpg"
+  }
+ ]
+}
