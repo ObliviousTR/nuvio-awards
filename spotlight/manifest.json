@@ -1,6 +1,6 @@
 {
   "id": "community.oblivioustr.nuvio-spotlight",
-  "version": "1.23.20261130",
+  "version": "1.23.20261201",
   "name": "Nuvio Spotlight",
   "description": "Rotating spotlights (actor, director, studio, saga, season, Oscar talent, legends, eras, Turkish stars) and daily charts, rebuilt from TMDB.",
   "resources": [
@@ -257,7 +257,7 @@
     {
       "type": "movie",
       "id": "spotlight-pulse-movies",
-      "name": "Family Gatherings · Movies",
+      "name": "Holiday Classics · Movies",
       "extra": [
         {
           "name": "search",
@@ -272,7 +272,7 @@
     {
       "type": "series",
       "id": "spotlight-pulse-series",
-      "name": "Family Gatherings · Series",
+      "name": "Holiday Classics · Series",
       "extra": [
         {
           "name": "search",

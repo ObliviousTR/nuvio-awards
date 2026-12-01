@@ -7,7 +7,7 @@
     "legend": "Humphrey Bogart | hover left-2 | hero tv-2",
     "powerhouse": "Legendary Pictures | hover left-2 | hero tv-2",
     "prestige": "Frances McDormand | hover left-2 | hero tv-2",
-    "pulse": "Family Gatherings | hover left-2 | hero tv-2",
+    "pulse": "Holiday Classics | hover left-2 | hero tv-2",
     "retro": "Screwball Comedies | hover left-2 | hero tv-2",
     "saga": "Spider-Man | hover left-2 | hero tv-2",
     "simkl": "poster-wall-1",
@@ -22,7 +22,7 @@
     "legend": "/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
     "powerhouse": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
     "prestige": "/oQHF0Y4gCw6VdPmapjsbZoxY2ht.jpg",
-    "pulse": "/kJsPVzdyBrYHLomuNv5SJDXUQ2f.jpg",
+    "pulse": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "retro": "/kSlO1pHpwQfPQdgVPr7dJiJNtJ8.jpg",
     "saga": "/waZqriYTuBE3WqXI3SDGi3kfDQE.jpg",
     "visionary": "/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
@@ -50,8 +50,8 @@
       "subject": "Frances McDormand"
     },
     "pulse": {
-      "since": "11-20",
-      "subject": "Family Gatherings"
+      "since": "12-01",
+      "subject": "Holiday Classics"
     },
     "retro": {
       "period": 23,
@@ -119,7 +119,7 @@
     "The Terminator Collection": 528,
     "X-Men Collection": 748
   },
-  "grown": "2026-11-24",
+  "grown": "2026-12-01",
   "history": {
     "headliner": {
       "Brad Pitt": "2026-10-26",
@@ -171,5 +171,5 @@
     }
   },
   "pin": {},
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
