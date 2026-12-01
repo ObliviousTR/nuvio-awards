@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-01",
+ "picks": {
+  "Action & Adventure": [
+   [
+    85,
+    "Raiders of the Lost Ark"
+   ],
+   [
+    361743,
+    "Top Gun: Maverick"
+   ],
+   [
+    353081,
+    "Mission: Impossible - Fallout"
+   ]
+  ],
+  "Sci-Fi & Fantasy": [
+   [
+    120,
+    "The Lord of the Rings: The Fellowship of the Ring"
+   ],
+   [
+    62,
+    "2001: A Space Odyssey"
+   ],
+   [
+    19995,
+    "Avatar"
+   ]
+  ],
+  "Comedy": [
+   [
+    18785,
+    "The Hangover"
+   ],
+   [
+    346698,
+    "Barbie"
+   ],
+   [
+    8467,
+    "Dumb and Dumber"
+   ]
+  ],
+  "Animation": [
+   [
+    354912,
+    "Coco"
+   ],
+   [
+    10681,
+    "WALL·E"
+   ],
+   [
+    150540,
+    "Inside Out"
+   ]
+  ],
+  "Drama": [
+   [
+    872585,
+    "Oppenheimer"
+   ],
+   [
+    497,
+    "The Green Mile"
+   ],
+   [
+    14,
+    "American Beauty"
+   ]
+  ],
+  "Crime": [
+   [
+    1422,
+    "The Departed"
+   ],
+   [
+    500,
+    "Reservoir Dogs"
+   ],
+   [
+    475557,
+    "Joker"
+   ]
+  ],
+  "Horror": [
+   [
+    4232,
+    "Scream"
+   ],
+   [
+    493922,
+    "Hereditary"
+   ],
+   [
+    377,
+    "A Nightmare on Elm Street"
+   ]
+  ],
+  "Mystery & Thriller": [
+   [
+    11324,
+    "Shutter Island"
+   ],
+   [
+    146233,
+    "Prisoners"
+   ],
+   [
+    1949,
+    "Zodiac"
+   ]
+  ],
+  "Romance & Rom-Com": [
+   [
+    509,
+    "Notting Hill"
+   ],
+   [
+    114,
+    "Pretty Woman"
+   ],
+   [
+    88,
+    "Dirty Dancing"
+   ]
+  ],
+  "Superhero": [
+   [
+    263115,
+    "Logan"
+   ],
+   [
+    1924,
+    "Superman"
+   ],
+   [
+    24428,
+    "The Avengers"
+   ]
+  ],
+  "Martial Arts": [
+   [
+    9470,
+    "Kung Fu Hustle"
+   ],
+   [
+    11230,
+    "Drunken Master"
+   ],
+   [
+    9316,
+    "Ong-Bak"
+   ]
+  ],
+  "History & War": [
+   [
+    324786,
+    "Hacksaw Ridge"
+   ],
+   [
+    792,
+    "Platoon"
+   ],
+   [
+    16869,
+    "Inglourious Basterds"
+   ]
+  ],
+  "Western": [
+   [
+    966,
+    "The Magnificent Seven"
+   ],
+   [
+    11969,
+    "Tombstone"
+   ],
+   [
+    273248,
+    "The Hateful Eight"
+   ]
+  ],
+  "Stand-Up Comedy": [
+   [
+    520594,
+    "John Mulaney: Kid Gorgeous at Radio City"
+   ],
+   [
+    529531,
+    "Hannah Gadsby: Nanette"
+   ],
+   [
+    18128,
+    "Chris Rock: Bring the Pain"
+   ]
+  ]
+ }
+}
