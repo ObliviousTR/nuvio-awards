@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-01",
+ "picks": {
+  "Feel-Good": [
+   [
+    1584,
+    "The School of Rock"
+   ],
+   [
+    316029,
+    "The Greatest Showman"
+   ],
+   [
+    369557,
+    "Sing Street"
+   ]
+  ],
+  "Cozy & Comforting": [
+   [
+    24803,
+    "Julie & Julia"
+   ],
+   [
+    392,
+    "Chocolat"
+   ],
+   [
+    639,
+    "When Harry Met Sally..."
+   ]
+  ],
+  "Adrenaline Rush": [
+   [
+    96721,
+    "Rush"
+   ],
+   [
+    137113,
+    "Edge of Tomorrow"
+   ],
+   [
+    1948,
+    "Crank"
+   ]
+  ],
+  "Epic & Sweeping": [
+   [
+    1495,
+    "Kingdom of Heaven"
+   ],
+   [
+    652,
+    "Troy"
+   ],
+   [
+    281957,
+    "The Revenant"
+   ]
+  ],
+  "Mind-Bending": [
+   [
+    38,
+    "Eternal Sunshine of the Spotless Mind"
+   ],
+   [
+    577922,
+    "Tenet"
+   ],
+   [
+    545611,
+    "Everything Everywhere All at Once"
+   ]
+  ],
+  "Slow Burn": [
+   [
+    242582,
+    "Nightcrawler"
+   ],
+   [
+    181886,
+    "Enemy"
+   ],
+   [
+    310131,
+    "The Witch"
+   ]
+  ],
+  "Dark & Gritty": [
+   [
+    101,
+    "Léon: The Professional"
+   ],
+   [
+    322,
+    "Mystic River"
+   ],
+   [
+    4771,
+    "Gone Baby Gone"
+   ]
+  ],
+  "Spooky & Creepy": [
+   [
+    2668,
+    "Sleepy Hollow"
+   ],
+   [
+    565,
+    "The Ring"
+   ],
+   [
+    49018,
+    "Insidious"
+   ]
+  ],
+  "Tearjerkers": [
+   [
+    4347,
+    "Atonement"
+   ],
+   [
+    332562,
+    "A Star Is Born"
+   ],
+   [
+    28178,
+    "Hachi: A Dog's Tale"
+   ]
+  ],
+  "80s & 90s Vibes": [
+   [
+    329,
+    "Jurassic Park"
+   ],
+   [
+    2108,
+    "The Breakfast Club"
+   ],
+   [
+    601,
+    "E.T. the Extra-Terrestrial"
+   ]
+  ]
+ }
+}
