@@ -1,4 +1,4 @@
-# Spotlight status — 2026-12-01
+# Spotlight status — 2026-12-03
 
 Next rotation (all rotating cards): **2026-12-07**
 Next Cultural Pulse theme starts: **2026-12-26**
@@ -13,7 +13,7 @@ Next Cultural Pulse theme starts: **2026-12-26**
 | The Living Legend | Humphrey Bogart | 58 | 0 |  |
 | Retro Rewind | Screwball Comedies | 100 | 0 |  |
 | Yerli Yıldız | Beren Saat | 5 | 7 |  |
-| The Cultural Pulse | Holiday Classics | 100 | 9 | ✓ |
+| The Cultural Pulse | Holiday Classics | 100 | 9 |  |
 | Fresh Out of Theaters | daily | 50 | 23 |  |
 | Box Office Champions | daily | 37 | 100 |  |
 | Certified Fresh & Must-See | daily | 57 | 51 |  |
@@ -32,7 +32,3 @@ Next Cultural Pulse theme starts: **2026-12-26**
 - **Retro Rewind**: 1934–1949; keywords=-
 - **Yerli Yıldız**: TMDB person 145499 Beren Saat (Acting)
 - **The Cultural Pulse**: keywords movie=207317|65|1991|1441 series=207317|65|1991|1441
-- headliner: added to the auto pool: Robert Downey Jr., Tom Holland, Sadie Sink
-- visionary: added to the auto pool: Francis Lawrence, Joe Russo, Anthony Russo
-- saga: added to the auto pool: The Avengers, Meet the Parents
-- yerli: added to the auto pool: Murat Yildirim, Cemre Baysel, Nesrin Cavadzade
