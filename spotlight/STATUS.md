@@ -1,4 +1,4 @@
-# Spotlight status — 2026-12-03
+# Spotlight status — 2026-12-04
 
 Next rotation (all rotating cards): **2026-12-07**
 Next Cultural Pulse theme starts: **2026-12-26**
@@ -14,7 +14,7 @@ Next Cultural Pulse theme starts: **2026-12-26**
 | Retro Rewind | Screwball Comedies | 100 | 0 |  |
 | Yerli Yıldız | Beren Saat | 5 | 7 |  |
 | The Cultural Pulse | Holiday Classics | 100 | 9 |  |
-| Fresh Out of Theaters | daily | 50 | 23 |  |
+| Fresh Out of Theaters | daily | 50 | 25 |  |
 | Box Office Champions | daily | 37 | 100 |  |
 | Certified Fresh & Must-See | daily | 57 | 51 |  |
 
