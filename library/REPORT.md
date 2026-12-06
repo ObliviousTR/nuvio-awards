@@ -1,4 +1,4 @@
-# Library report — 2026-11-29
+# Library report — 2026-12-06
 
 648 catalogs
 
@@ -198,7 +198,7 @@
 - Al Pacino: Essential Films 63; Top Rated 46; Latest 63; Series 3
 - Robert De Niro: Essential Films 100; Top Rated 84; Latest 100; Series 3
 - Denzel Washington: Essential Films 54; Top Rated 46; Latest 54
-- Anthony Hopkins: Essential Films 88; Top Rated 60; Latest 88; Series 2
+- Anthony Hopkins: Essential Films 88; Top Rated 61; Latest 88; Series 2
 - Jack Nicholson: Essential Films 55; Top Rated 35; Latest 55
 - Morgan Freeman: Essential Films 87; Top Rated 74; Latest 87; Series 2
 - Samuel L. Jackson: Essential Films 100; Top Rated 86; Latest 100; Series 5
@@ -209,7 +209,7 @@
 - Margot Robbie: Essential Films 25; Top Rated 24; Latest 25
 - Anya Taylor-Joy: Essential Films 20; Top Rated 17; Latest 20; Series 5
 - Florence Pugh: Essential Films 21; Top Rated 17; Latest 21; Series 4
-- Natalie Portman: Essential Films 49; Top Rated 45; Latest 49
+- Natalie Portman: Essential Films 50; Top Rated 45; Latest 50
 - Tom Cruise: Essential Films 47; Top Rated 45; Latest 47
 - Keanu Reeves: Essential Films 72; Top Rated 58; Latest 72
 - Tom Hardy: Essential Films 40; Top Rated 28; Latest 40; Series 7
@@ -219,13 +219,13 @@
 - Steve Carell: Essential Films 33; Top Rated 33; Latest 33; Series 8
 - Simon Pegg: Essential Films 39; Top Rated 31; Latest 39; Series 8
 - Jackie Chan: Essential Films 100; Top Rated 61; Latest 100
-- Song Kang-ho: Essential Films 32; Top Rated 16; Latest 32; Series 2
+- Song Kang-ho: Essential Films 32; Top Rated 17; Latest 32; Series 2
 - Robert Pattinson: Essential Films 35; Top Rated 28; Latest 35
 - Meryl Streep: Essential Films 63; Top Rated 53; Latest 63; Series 4
-- Anne Hathaway: Essential Films 43; Top Rated 40; Latest 43
+- Anne Hathaway: Essential Films 43; Top Rated 41; Latest 43
 - Tilda Swinton: Essential Films 67; Top Rated 43; Latest 67
 - Javier Bardem: Essential Films 49; Top Rated 33; Latest 49
-- Oscar Isaac: Essential Films 41; Top Rated 30; Latest 41; Series 4
+- Oscar Isaac: Essential Films 41; Top Rated 31; Latest 41; Series 4
 - Frances McDormand: Essential Films 41; Top Rated 31; Latest 41; Series 3
 - Sam Rockwell: Essential Films 66; Top Rated 47; Latest 66; Series 2
 - Ethan Hawke: Essential Films 73; Top Rated 53; Latest 73; Series 4
@@ -248,7 +248,7 @@
 - Stanley Kubrick: Best Of 16; Recent 16
 - Christopher Nolan: Best Of 14; Recent 17
 - Martin Scorsese: Best Of 33; Recent 54; Series 3
-- Quentin Tarantino: Best Of 14; Recent 14; Series 3
+- Quentin Tarantino: Best Of 14; Recent 15; Series 3
 - Denis Villeneuve: Best Of 12; Recent 16
 - David Fincher: Best Of 12; Recent 19; Series 3
 - Steven Spielberg: Best Of 35; Recent 42; Series 10
@@ -259,18 +259,18 @@
 - Francis Ford Coppola: Best Of 22; Recent 32; Series 2
 - Ridley Scott: Best Of 30; Recent 35; Series 7
 - James Cameron: Best Of 11; Recent 17
-- Paul Thomas Anderson: Best Of 11; Recent 20
+- Paul Thomas Anderson: Best Of 11; Recent 19
 - Joel & Ethan Coen: Best Of 23; Recent 24
 - Wes Anderson: Best Of 19; Recent 19
 - Guillermo del Toro: Best Of 12; Recent 14; Series 3
-- Yorgos Lanthimos: Best Of 10; Recent 15
+- Yorgos Lanthimos: Best Of 10; Recent 16
 - Alfonso Cuarón: Best Of 8; Recent 13; Series 4
 - Alejandro González Iñárritu: Best Of 9; Recent 15; Series 2
 - Alex Garland: Filmography 5
 - Jordan Peele: Filmography 3; Series 4
 - Robert Eggers: Filmography 7
 - Ari Aster: Filmography 7
-- David Lynch: Best Of 16; Recent 47; Series 4
+- David Lynch: Best Of 16; Recent 50; Series 5
 - Sergio Leone: Filmography 8
 - Edgar Wright: Best Of 8; Recent 13; Series 7
 - Guy Ritchie: Best Of 18; Recent 20; Series 4
@@ -292,10 +292,9 @@
 - Star Wars → LEGO Star Wars: The Yoda Chronicles (2013) `tv:61513` [title]
 - Godzilla & Kong → A Countess from Hong Kong (1967) `movie:2984` [title]
 - Godzilla & Kong → The Man from Hong Kong (1975) `movie:21990` [title]
+- Godzilla & Kong → Ang Utol Kong Hoodlum (2011) `tv:17456` [title]
 - Alien & Predator → Ben 10: Alien Swarm (2009) `movie:25642` [title]
 - Alien & Predator → Alien Trespass (2009) `movie:16634` [title]
-- Alien & Predator → Alien Raiders (2008) `movie:13954` [title]
-- Alien & Predator → Dr. Alien (1989) `movie:67317` [title]
 - Jurassic Park → Jurassic Hunt (2021) `movie:848278` [title]
 - Jurassic Park → Jurassic Galaxy (2018) `movie:540247` [title]
 - Jurassic Park → Jurassic Shark (2012) `movie:120846` [title]

@@ -9,16 +9,6 @@
    "key": "movie:16634",
    "signals": "title",
    "title": "Alien Trespass (2009)"
-  },
-  {
-   "key": "movie:13954",
-   "signals": "title",
-   "title": "Alien Raiders (2008)"
-  },
-  {
-   "key": "movie:67317",
-   "signals": "title",
-   "title": "Dr. Alien (1989)"
   }
  ],
  "batman": [
@@ -38,6 +28,11 @@
    "key": "movie:21990",
    "signals": "title",
    "title": "The Man from Hong Kong (1975)"
+  },
+  {
+   "key": "tv:17456",
+   "signals": "title",
+   "title": "Ang Utol Kong Hoodlum (2011)"
   }
  ],
  "indiana": [
