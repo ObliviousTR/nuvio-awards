@@ -3,75 +3,75 @@
     "boxoffice": "static",
     "certified": "static",
     "fresh": "static",
-    "headliner": "Jesse Plemons | hover left-2 | hero tv-2",
-    "legend": "Humphrey Bogart | hover left-2 | hero tv-2",
-    "powerhouse": "Legendary Pictures | hover left-2 | hero tv-2",
-    "prestige": "Frances McDormand | hover left-2 | hero tv-2",
+    "headliner": "Robert Downey Jr. | hover left-2 | hero tv-2",
+    "legend": "Marilyn Monroe | hover left-2 | hero tv-2",
+    "powerhouse": "Lionsgate | hover left-2 | hero tv-2",
+    "prestige": "Sean Penn | hover left-2 | hero tv-2",
     "pulse": "Holiday Classics | hover left-2 | hero tv-2",
-    "retro": "Screwball Comedies | hover left-2 | hero tv-2",
-    "saga": "Spider-Man | hover left-2 | hero tv-2",
+    "retro": "80s Christmas Classics | hover left-2 | hero tv-2",
+    "saga": "The Avengers | hover left-2 | hero tv-2",
     "simkl": "poster-wall-1",
-    "visionary": "Denis Villeneuve | hover left-2 | hero tv-2",
-    "yerli": "Beren Saat | hover left-2 | hero tv-2"
+    "visionary": "Chris Columbus | hover left-2 | hero tv-2",
+    "yerli": "Tuba Büyüküstün | hover left-2 | hero tv-2"
   },
   "backdrops": {
     "boxoffice": "/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
     "certified": "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
     "fresh": "/4tjxYg2AbOzzG9G1YuiT2NzYhlH.jpg",
-    "headliner": "/uLXK1LQM28XovWHPao3ViTeggXA.jpg",
-    "legend": "/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
-    "powerhouse": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
-    "prestige": "/oQHF0Y4gCw6VdPmapjsbZoxY2ht.jpg",
+    "headliner": "/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+    "legend": "/sv2VnbZmgy2rkrtkA2nz7rzH0VK.jpg",
+    "powerhouse": "/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
+    "prestige": "/8hSjOHRY4OUEpqxszYbMdem8z9C.jpg",
     "pulse": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "retro": "/kSlO1pHpwQfPQdgVPr7dJiJNtJ8.jpg",
-    "saga": "/waZqriYTuBE3WqXI3SDGi3kfDQE.jpg",
-    "visionary": "/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
-    "yerli": "/wEwE7WtkoQSW7ZmlRI8fRz3C0LQ.jpg"
+    "retro": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+    "saga": "/2UNUv4NJdC36E5myDHACBJ99EwL.jpg",
+    "visionary": "/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+    "yerli": "/qa2Oonwq1hNews3snq0aWgL0w24.jpg"
   },
   "cards": {
     "headliner": {
-      "period": 23,
-      "reason": "In theaters now: The Hunger Games: Sunrise on the Reaping",
-      "subject": "Jesse Plemons"
+      "period": 24,
+      "reason": "Coming to theaters: Avengers: Doomsday",
+      "subject": "Robert Downey Jr."
     },
     "legend": {
-      "period": 23,
+      "period": 24,
       "reason": null,
-      "subject": "Humphrey Bogart"
+      "subject": "Marilyn Monroe"
     },
     "powerhouse": {
-      "period": 23,
+      "period": 24,
       "reason": null,
-      "subject": "Legendary Pictures"
+      "subject": "Lionsgate"
     },
     "prestige": {
-      "period": 23,
+      "period": 24,
       "reason": null,
-      "subject": "Frances McDormand"
+      "subject": "Sean Penn"
     },
     "pulse": {
       "since": "12-01",
       "subject": "Holiday Classics"
     },
     "retro": {
-      "period": 23,
+      "period": 24,
       "reason": null,
-      "subject": "Screwball Comedies"
+      "subject": "80s Christmas Classics"
     },
     "saga": {
-      "period": 23,
-      "reason": "New chapter · Spider-Man: Brand New Day",
-      "subject": "Spider-Man"
+      "period": 24,
+      "reason": "New chapter · Avengers: Doomsday",
+      "subject": "The Avengers"
     },
     "visionary": {
-      "period": 23,
+      "period": 24,
       "reason": null,
-      "subject": "Denis Villeneuve"
+      "subject": "Chris Columbus"
     },
     "yerli": {
-      "period": 23,
+      "period": 24,
       "reason": null,
-      "subject": "Beren Saat"
+      "subject": "Tuba Büyüküstün"
     }
   },
   "collection_ids": {
@@ -125,27 +125,32 @@
       "Brad Pitt": "2026-10-26",
       "Jenna Ortega": "2026-10-20",
       "Jesse Plemons": "2026-11-23",
+      "Robert Downey Jr.": "2026-12-07",
       "Timothée Chalamet": "2026-11-09"
     },
     "legend": {
       "Audrey Hepburn": "2026-11-09",
       "Boris Karloff": "2026-10-26",
       "Humphrey Bogart": "2026-11-23",
+      "Marilyn Monroe": "2026-12-07",
       "Vincent Price": "2026-10-20"
     },
     "powerhouse": {
       "A24": "2026-11-09",
       "Blumhouse Productions": "2026-10-20",
       "Hammer Film Productions": "2026-10-26",
-      "Legendary Pictures": "2026-11-23"
+      "Legendary Pictures": "2026-11-23",
+      "Lionsgate": "2026-12-07"
     },
     "prestige": {
       "Daniel Day Lewis": "2026-11-09",
       "Frances McDormand": "2026-11-23",
       "Jack Nicholson": "2026-10-26",
-      "Meryl Streep": "2026-10-20"
+      "Meryl Streep": "2026-10-20",
+      "Sean Penn": "2026-12-07"
     },
     "retro": {
+      "80s Christmas Classics": "2026-12-07",
       "Film Noir": "2026-11-09",
       "Golden Age of Slashers": "2026-10-26",
       "Screwball Comedies": "2026-11-23",
@@ -155,10 +160,12 @@
       "Alien": "2026-10-20",
       "Meet the Parents": "2026-11-09",
       "Rocky & Creed": "2026-10-26",
-      "Spider-Man": "2026-11-23"
+      "Spider-Man": "2026-11-23",
+      "The Avengers": "2026-12-07"
     },
     "visionary": {
       "Ari Aster": "2026-10-26",
+      "Chris Columbus": "2026-12-07",
       "Christopher Nolan": "2026-11-09",
       "Denis Villeneuve": "2026-11-23",
       "Jordan Peele": "2026-10-20"
@@ -167,9 +174,10 @@
       "Beren Saat": "2026-11-23",
       "Cem Yılmaz": "2026-11-09",
       "Haluk Bilginer": "2026-10-26",
-      "Kıvanç Tatlıtuğ": "2026-10-20"
+      "Kıvanç Tatlıtuğ": "2026-10-20",
+      "Tuba Büyüküstün": "2026-12-07"
     }
   },
   "pin": {},
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 }

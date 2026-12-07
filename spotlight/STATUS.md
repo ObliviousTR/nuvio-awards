@@ -1,34 +1,34 @@
-# Spotlight status — 2026-12-06
+# Spotlight status — 2026-12-07
 
-Next rotation (all rotating cards): **2026-12-07**
+Next rotation (all rotating cards): **2026-12-21**
 Next Cultural Pulse theme starts: **2026-12-26**
 
 | Card | Subject | Movies | Series | New art |
 |---|---|---:|---:|:-:|
-| The Headliner | Jesse Plemons | 31 | 7 |  |
-| The Visionary | Denis Villeneuve | 16 | 0 |  |
-| The Powerhouse | Legendary Pictures | 70 | 0 |  |
-| The Saga | Spider-Man Saga | 9 | 0 |  |
-| The Prestige Darling | Frances McDormand | 41 | 3 |  |
-| The Living Legend | Humphrey Bogart | 58 | 0 |  |
-| Retro Rewind | Screwball Comedies | 100 | 0 |  |
-| Yerli Yıldız | Beren Saat | 5 | 7 |  |
+| The Headliner | Robert Downey Jr. | 64 | 3 | ✓ |
+| The Visionary | Chris Columbus | 19 | 0 | ✓ |
+| The Powerhouse | Lionsgate | 100 | 1 | ✓ |
+| The Saga | The Avengers Saga | 4 | 0 | ✓ |
+| The Prestige Darling | Sean Penn | 46 | 2 | ✓ |
+| The Living Legend | Marilyn Monroe | 24 | 0 | ✓ |
+| Retro Rewind | 80s Christmas Classics | 42 | 0 | ✓ |
+| Yerli Yıldız | Tuba Büyüküstün | 12 | 11 | ✓ |
 | The Cultural Pulse | Holiday Classics | 100 | 9 |  |
-| Fresh Out of Theaters | daily | 50 | 24 |  |
+| Fresh Out of Theaters | daily | 50 | 23 |  |
 | Box Office Champions | daily | 37 | 100 |  |
-| Certified Fresh & Must-See | daily | 57 | 51 |  |
+| Certified Fresh & Must-See | daily | 57 | 50 |  |
 
 ## Notes
-- **The Headliner**: TMDB person 88124 Jesse Plemons (Acting)
-- **The Headliner**: topical pick: In theaters now: The Hunger Games: Sunrise on the Reaping
-- **The Visionary**: TMDB person 137427 Denis Villeneuve (Directing)
-- **The Powerhouse**: company 923 = Legendary Pictures
-- **The Saga**: collection 556 = Spider-Man Collection
-- **The Saga**: collection 125574 = The Amazing Spider-Man Collection
-- **The Saga**: collection 531241 = Spider-Man (MCU) Collection  (WARNING: not an exact name match)
-- **The Saga**: topical pick: New chapter · Spider-Man: Brand New Day
-- **The Prestige Darling**: TMDB person 3910 Frances McDormand (Acting)
-- **The Living Legend**: TMDB person 4110 Humphrey Bogart (Acting)
-- **Retro Rewind**: 1934–1949; keywords=-
-- **Yerli Yıldız**: TMDB person 145499 Beren Saat (Acting)
+- **The Headliner**: TMDB person 3223 Robert Downey Jr. (Acting)
+- **The Headliner**: topical pick: Coming to theaters: Avengers: Doomsday
+- **The Visionary**: TMDB person 10965 Chris Columbus (Directing)
+- **The Powerhouse**: company 1632 = Lionsgate
+- **The Saga**: collection 86311 = The Avengers Collection
+- **The Saga**: topical pick: New chapter · Avengers: Doomsday
+- **The Prestige Darling**: TMDB person 2228 Sean Penn (Acting)
+- **The Living Legend**: TMDB person 3149 Marilyn Monroe (Acting)
+- **Retro Rewind**: 1980–1999; keywords=207317
+- **Yerli Yıldız**: TMDB person 142855 Tuba Büyüküstün (Acting)
 - **The Cultural Pulse**: keywords movie=207317|65|1991|1441 series=207317|65|1991|1441
+- headliner: topical: Robert Downey Jr. (Coming to theaters: Avengers: Doomsday); Tom Holland (In theaters now: Spider-Man: Brand New Day); Sadie Sink (In theaters now: Spider-Man: Brand New Day); Zendaya (Coming to theaters: Dune: Part Three); Natalie Portman (In theaters now: The Gallerist)
+- saga: topical: The Avengers (New chapter · Avengers: Doomsday); Dune (New chapter · Dune: Part Three); Jumanji (New chapter · Jumanji: Open World)
