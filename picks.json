@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-07",
+ "picks": [
+  {
+   "id": "trending-movies",
+   "kind": "movie",
+   "tmdb": 1003596,
+   "title": "Avengers: Doomsday",
+   "subtitle": "#1 THIS WEEK  \u00b7  AVENGERS: DOOMSDAY",
+   "backdrop": "/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+  },
+  {
+   "id": "trending-series",
+   "kind": "tv",
+   "tmdb": 294607,
+   "title": "Trinity",
+   "subtitle": "#1 THIS WEEK  \u00b7  TRINITY",
+   "backdrop": "/k2wfgfa1pAfegSnbGObFuibLIZH.jpg"
+  },
+  {
+   "id": "new-movies",
+   "kind": "movie",
+   "tmdb": 1300968,
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "subtitle": "NEW RELEASE  \u00b7  THE HUNGER GAMES: SUNRISE ON THE REAPING",
+   "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+  },
+  {
+   "id": "new-series",
+   "kind": "tv",
+   "tmdb": 171802,
+   "title": "Blade Runner 2099",
+   "subtitle": "NEW THIS SEASON  \u00b7  BLADE RUNNER 2099",
+   "backdrop": "/uOlIq21Rx0Sl7y39b1znTfQYGb7.jpg"
+  },
+  {
+   "id": "box-office",
+   "kind": "movie",
+   "tmdb": 969681,
+   "title": "Spider-Man: Brand New Day",
+   "subtitle": "#1 OF THE YEAR  \u00b7  SPIDER-MAN: BRAND NEW DAY",
+   "backdrop": "/sYsaVy047cfGTLMfcRihee3ShnM.jpg"
+  },
+  {
+   "id": "certified",
+   "kind": "movie",
+   "tmdb": 687163,
+   "title": "Project Hail Mary",
+   "subtitle": "CRITICS' PICK  \u00b7  PROJECT HAIL MARY",
+   "backdrop": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg"
+  },
+  {
+   "id": "hidden-gems",
+   "kind": "movie",
+   "tmdb": 103731,
+   "title": "Mud",
+   "subtitle": "UNDERRATED FILMS WORTH DISCOVERING",
+   "backdrop": "/otmqSaptLwYutON1oZEgBLZeBEQ.jpg"
+  },
+  {
+   "id": "prestige",
+   "kind": "movie",
+   "tmdb": 581734,
+   "title": "Nomadland",
+   "subtitle": "AWARD WINNERS & CRITICS' FAVOURITES",
+   "backdrop": "/bjjZXrP8PEdFeJkKERc62xlarMI.jpg"
+  },
+  {
+   "id": "top-rated",
+   "kind": "movie",
+   "tmdb": 424,
+   "title": "Schindler's List",
+   "subtitle": "THE GREATEST FILMS EVER MADE",
+   "backdrop": "/loRmRzQXZeqG78TqZuyvSlEQfZb.jpg"
+  }
+ ]
+}
