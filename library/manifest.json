@@ -1,6 +1,6 @@
 {
  "id": "community.oblivioustr.nuvio-library",
- "version": "1.0.20261209",
+ "version": "1.0.20261210",
  "name": "Nuvio Library",
  "description": "Film universes & franchises, collection folders, iconic actors and legendary directors, rebuilt weekly from TMDB.",
  "resources": [
@@ -14821,25 +14821,6 @@
    "type": "series",
    "id": "gen-streaming-services-paramount-docuseries",
    "name": "Paramount+ · Docuseries",
-   "extra": [
-    {
-     "name": "search",
-     "isRequired": true
-    },
-    {
-     "name": "folder",
-     "isRequired": true
-    },
-    {
-     "name": "skip",
-     "isRequired": false
-    }
-   ]
-  },
-  {
-   "type": "series",
-   "id": "gen-streaming-services-paramount-nature-docuseries",
-   "name": "Paramount+ · Nature Docuseries",
    "extra": [
     {
      "name": "search",
