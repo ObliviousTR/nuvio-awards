@@ -1,4 +1,4 @@
-# Spotlight status — 2026-12-10
+# Spotlight status — 2026-12-11
 
 Next rotation (all rotating cards): **2026-12-21**
 Next Cultural Pulse theme starts: **2026-12-26**
@@ -14,7 +14,7 @@ Next Cultural Pulse theme starts: **2026-12-26**
 | Retro Rewind | 80s Christmas Classics | 42 | 0 |  |
 | Yerli Yıldız | Tuba Büyüküstün | 12 | 11 |  |
 | The Cultural Pulse | Holiday Classics | 100 | 9 |  |
-| Fresh Out of Theaters | daily | 50 | 22 |  |
+| Fresh Out of Theaters | daily | 50 | 23 |  |
 | Box Office Champions | daily | 38 | 100 |  |
 | Certified Fresh & Must-See | daily | 58 | 49 |  |
 
