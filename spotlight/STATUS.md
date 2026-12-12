@@ -1,4 +1,4 @@
-# Spotlight status — 2026-12-11
+# Spotlight status — 2026-12-12
 
 Next rotation (all rotating cards): **2026-12-21**
 Next Cultural Pulse theme starts: **2026-12-26**
