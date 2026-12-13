@@ -1,4 +1,4 @@
-# Library report — 2026-12-06
+# Library report — 2026-12-13
 
 648 catalogs
 
@@ -177,20 +177,20 @@
 - **Sci-Fi Collections**: 13 rails — Back to the Future (3), Blade Runner (2), Divergent (3), Pacific Rim (2), RoboCop (3), Starship Troopers (3), The Hunger Games (4), TRON (3), Avatar (3), Cloverfield (3), The Chronicles of Riddick (3), Men in Black (3), The Maze Runner (3)
 - **Thriller Collections**: 7 rails — Hannibal Lecter (3), Escape Room (2), Don't Breathe (2), Sicario (2), Eastrail 177 (3), The Jack Ryan (3), Basic Instinct (2)
 - **War Collections**: 8 rails — Rambo (5), Sniper (12), Jarhead (4), Behind Enemy Lines (4), Missing in Action (3), The Dirty Dozen (4), The Guns of Navarone (2), Iron Eagle (4)
-- **Anime Film Collections**: 8 rails — Detective Conan (29), Dragon Ball (4), Evangelion (4), My Hero Academia (4), Naruto (11), One Piece (14), Demon Slayer (2), Pokémon (5)
+- **Anime Film Collections**: 8 rails — Detective Conan (30), Dragon Ball (4), Evangelion (4), My Hero Academia (4), Naruto (6), One Piece (14), Demon Slayer (2), Pokémon (5)
 
 ## People
 - Christian Bale: Essential Films 50; Top Rated 42; Latest 50
 - Gary Oldman: Essential Films 66; Top Rated 51; Latest 66
 - Daniel Day-Lewis: Essential Films 19; Top Rated 16; Latest 19
 - Leonardo DiCaprio: Essential Films 33; Top Rated 31; Latest 33
-- Brad Pitt: Essential Films 56; Top Rated 48; Latest 56
+- Brad Pitt: Essential Films 57; Top Rated 48; Latest 57
 - Joaquin Phoenix: Essential Films 38; Top Rated 35; Latest 38
 - Matthew McConaughey: Essential Films 49; Top Rated 42; Latest 49; Series 3
 - Jake Gyllenhaal: Essential Films 44; Top Rated 38; Latest 44
 - Cillian Murphy: Essential Films 40; Top Rated 30; Latest 40; Series 2
 - Mads Mikkelsen: Essential Films 45; Top Rated 32; Latest 45; Series 2
-- Willem Dafoe: Essential Films 100; Top Rated 75; Latest 100
+- Willem Dafoe: Essential Films 100; Top Rated 74; Latest 100
 - Christoph Waltz: Essential Films 32; Top Rated 25; Latest 32; Series 3
 - Philip Seymour Hoffman: Essential Films 49; Top Rated 40; Latest 49
 - Bryan Cranston: Essential Films 42; Top Rated 30; Latest 42; Series 10
@@ -204,13 +204,13 @@
 - Samuel L. Jackson: Essential Films 100; Top Rated 86; Latest 100; Series 5
 - Emma Stone: Essential Films 29; Top Rated 28; Latest 29; Series 3
 - Cate Blanchett: Essential Films 58; Top Rated 48; Latest 58; Series 3
-- Amy Adams: Essential Films 45; Top Rated 38; Latest 45; Series 3
+- Amy Adams: Essential Films 46; Top Rated 38; Latest 46; Series 3
 - Toni Collette: Essential Films 66; Top Rated 37; Latest 66; Series 8
 - Margot Robbie: Essential Films 25; Top Rated 24; Latest 25
 - Anya Taylor-Joy: Essential Films 20; Top Rated 17; Latest 20; Series 5
 - Florence Pugh: Essential Films 21; Top Rated 17; Latest 21; Series 4
 - Natalie Portman: Essential Films 50; Top Rated 45; Latest 50
-- Tom Cruise: Essential Films 47; Top Rated 45; Latest 47
+- Tom Cruise: Essential Films 48; Top Rated 46; Latest 48
 - Keanu Reeves: Essential Films 72; Top Rated 58; Latest 72
 - Tom Hardy: Essential Films 40; Top Rated 28; Latest 40; Series 7
 - Ryan Gosling: Essential Films 29; Top Rated 27; Latest 29
@@ -236,7 +236,7 @@
 - Kate Winslet: Essential Films 41; Top Rated 36; Latest 41; Series 3
 - Nicole Kidman: Essential Films 67; Top Rated 61; Latest 67; Series 10
 - Charlize Theron: Essential Films 51; Top Rated 48; Latest 51
-- Hugh Jackman: Essential Films 40; Top Rated 35; Latest 40; Series 2
+- Hugh Jackman: Essential Films 41; Top Rated 36; Latest 41; Series 2
 - Matt Damon: Essential Films 68; Top Rated 67; Latest 68
 - Robert Downey Jr.: Essential Films 64; Top Rated 44; Latest 64; Series 3
 - Timothée Chalamet: Essential Films 23; Top Rated 21; Latest 23; Series 2
@@ -248,29 +248,29 @@
 - Stanley Kubrick: Best Of 16; Recent 16
 - Christopher Nolan: Best Of 14; Recent 17
 - Martin Scorsese: Best Of 33; Recent 54; Series 3
-- Quentin Tarantino: Best Of 14; Recent 15; Series 3
+- Quentin Tarantino: Best Of 14; Recent 14; Series 3
 - Denis Villeneuve: Best Of 12; Recent 16
 - David Fincher: Best Of 12; Recent 19; Series 3
 - Steven Spielberg: Best Of 35; Recent 42; Series 10
-- Akira Kurosawa: Best Of 25; Recent 32
+- Akira Kurosawa: Best Of 27; Recent 32
 - Hayao Miyazaki: Best Of 12; Recent 25; Series 3
 - Bong Joon-ho: Best Of 9; Recent 15
 - Park Chan-wook: Best Of 11; Recent 20; Series 2
 - Francis Ford Coppola: Best Of 22; Recent 32; Series 2
 - Ridley Scott: Best Of 30; Recent 35; Series 7
-- James Cameron: Best Of 11; Recent 17
+- James Cameron: Best Of 11; Recent 16
 - Paul Thomas Anderson: Best Of 11; Recent 19
 - Joel & Ethan Coen: Best Of 23; Recent 24
 - Wes Anderson: Best Of 19; Recent 19
 - Guillermo del Toro: Best Of 12; Recent 14; Series 3
-- Yorgos Lanthimos: Best Of 10; Recent 16
+- Yorgos Lanthimos: Best Of 10; Recent 15
 - Alfonso Cuarón: Best Of 8; Recent 13; Series 4
-- Alejandro González Iñárritu: Best Of 9; Recent 15; Series 2
+- Alejandro González Iñárritu: Best Of 11; Recent 16; Series 2
 - Alex Garland: Filmography 5
 - Jordan Peele: Filmography 3; Series 4
 - Robert Eggers: Filmography 7
 - Ari Aster: Filmography 7
-- David Lynch: Best Of 16; Recent 50; Series 5
+- David Lynch: Best Of 16; Recent 47; Series 5
 - Sergio Leone: Filmography 8
 - Edgar Wright: Best Of 8; Recent 13; Series 7
 - Guy Ritchie: Best Of 18; Recent 20; Series 4
@@ -288,18 +288,22 @@
 ## Candidates (one signal — approve or reject)
 - Batman & Gotham → Mera Naam Joker (1970) `movie:21466` [title]
 - Spider-Verse → Wild Arms: Twilight Venom (1999) `tv:39026` [title]
-- X-Men & Mutants → Astonishing X-Men (2009) `tv:117657` [title]
 - Star Wars → LEGO Star Wars: The Yoda Chronicles (2013) `tv:61513` [title]
 - Godzilla & Kong → A Countess from Hong Kong (1967) `movie:2984` [title]
 - Godzilla & Kong → The Man from Hong Kong (1975) `movie:21990` [title]
 - Godzilla & Kong → Ang Utol Kong Hoodlum (2011) `tv:17456` [title]
+- Godzilla & Kong → From Hong Kong to Beijing (2023) `tv:234874` [title]
 - Alien & Predator → Ben 10: Alien Swarm (2009) `movie:25642` [title]
 - Alien & Predator → Alien Trespass (2009) `movie:16634` [title]
+- Alien & Predator → Alien Dawn (2013) `tv:46747` [title]
 - Jurassic Park → Jurassic Hunt (2021) `movie:848278` [title]
 - Jurassic Park → Jurassic Galaxy (2018) `movie:540247` [title]
 - Jurassic Park → Jurassic Shark (2012) `movie:120846` [title]
 - Transformers → Transformers: The Headmasters (1987) `tv:19237` [title]
 - Transformers → Transformers: Robots in Disguise (2000) `tv:20469` [title]
+- Transformers → Transformers: Rescue Bots Academy (2018) `tv:85521` [title]
+- Indiana Jones → The Adventures of Young Indiana Jones: Spring Break Adventure (1999) `movie:222046` [title]
 - Indiana Jones → The Adventures of Young Indiana Jones: My First Adventure (2000) `movie:222037` [title]
 
 ## Log
+- Batman & Gotham: added Batman: Knightfall Part 2: Knightquest (2026) [co+title]
