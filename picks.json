@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-14",
+ "picks": [
+  {
+   "id": "trending-movies",
+   "kind": "movie",
+   "tmdb": 1003596,
+   "title": "Avengers: Doomsday",
+   "subtitle": "#1 THIS WEEK  \u00b7  AVENGERS: DOOMSDAY",
+   "backdrop": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg"
+  },
+  {
+   "id": "trending-series",
+   "kind": "tv",
+   "tmdb": 259909,
+   "title": "Dexter: Resurrection",
+   "subtitle": "#1 THIS WEEK  \u00b7  DEXTER: RESURRECTION",
+   "backdrop": "/8J0SjKToFBbg8dKpocVOCsrC77C.jpg"
+  },
+  {
+   "id": "new-movies",
+   "kind": "movie",
+   "tmdb": 1400940,
+   "title": "Clayface",
+   "subtitle": "NEW RELEASE  \u00b7  CLAYFACE",
+   "backdrop": "/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg"
+  },
+  {
+   "id": "new-series",
+   "kind": "tv",
+   "tmdb": 291507,
+   "title": "The Body",
+   "subtitle": "NEW THIS SEASON  \u00b7  THE BODY",
+   "backdrop": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg"
+  },
+  {
+   "id": "box-office",
+   "kind": "movie",
+   "tmdb": 969681,
+   "title": "Spider-Man: Brand New Day",
+   "subtitle": "#1 OF THE YEAR  \u00b7  SPIDER-MAN: BRAND NEW DAY",
+   "backdrop": "/sYsaVy047cfGTLMfcRihee3ShnM.jpg"
+  },
+  {
+   "id": "certified",
+   "kind": "movie",
+   "tmdb": 936075,
+   "title": "Michael",
+   "subtitle": "CRITICS' PICK  \u00b7  MICHAEL",
+   "backdrop": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg"
+  },
+  {
+   "id": "hidden-gems",
+   "kind": "movie",
+   "tmdb": 103731,
+   "title": "Mud",
+   "subtitle": "UNDERRATED FILMS WORTH DISCOVERING",
+   "backdrop": "/otmqSaptLwYutON1oZEgBLZeBEQ.jpg"
+  },
+  {
+   "id": "prestige",
+   "kind": "movie",
+   "tmdb": 581734,
+   "title": "Nomadland",
+   "subtitle": "AWARD WINNERS & CRITICS' FAVOURITES",
+   "backdrop": "/bjjZXrP8PEdFeJkKERc62xlarMI.jpg"
+  },
+  {
+   "id": "top-rated",
+   "kind": "movie",
+   "tmdb": 424,
+   "title": "Schindler's List",
+   "subtitle": "THE GREATEST FILMS EVER MADE",
+   "backdrop": "/loRmRzQXZeqG78TqZuyvSlEQfZb.jpg"
+  }
+ ]
+}
