@@ -125,6 +125,21 @@
    "name": "Tom Holland",
    "auto": true,
    "added": "2026-12-08"
+  },
+  {
+   "name": "Robert Downey Jr.",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Chris Evans",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Tom Holland",
+   "auto": true,
+   "added": "2026-12-15"
   }
  ],
  "visionary": [
@@ -247,6 +262,21 @@
    "name": "Destin Daniel Cretton",
    "auto": true,
    "added": "2026-12-08"
+  },
+  {
+   "name": "Joe Russo",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Anthony Russo",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "James Watkins",
+   "auto": true,
+   "added": "2026-12-15"
   }
  ],
  "saga": [
@@ -369,6 +399,30 @@
    ],
    "auto": true,
    "added": "2026-12-08"
+  },
+  {
+   "name": "The Avengers",
+   "collections": [
+    86311
+   ],
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Meet the Parents",
+   "collections": [
+    51509
+   ],
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Jumanji",
+   "collections": [
+    495527
+   ],
+   "auto": true,
+   "added": "2026-12-15"
   }
  ],
  "yerli": [
@@ -476,6 +530,21 @@
    "name": "Cemre Baysel",
    "auto": true,
    "added": "2026-12-08"
+  },
+  {
+   "name": "Aybüke Pusat",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Deniz Can Aktaş",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Uraz Kaygılaroğlu",
+   "auto": true,
+   "added": "2026-12-15"
   }
  ]
 }
