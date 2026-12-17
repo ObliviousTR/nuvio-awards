@@ -4,7 +4,7 @@ The best-known titles each rail leaves out (by vote count). To keep one, add its
 
 ## Netflix · Türk Filmleri · Netflix TR (movie) - 111 kept of 113 looked at
 
-## Netflix · Türk Dizileri · Netflix Original (series) - 38 kept of 39 looked at
+## Netflix · Türk Dizileri · Netflix Original (series) - 39 kept of 40 looked at
 
 ## Netflix · Action & Adventure Movies (movie) - 300 kept of 400 looked at
 - kept (not its first genre): Heat (1995) - Crime, Drama, Action
@@ -68,7 +68,7 @@ The best-known titles each rail leaves out (by vote count). To keep one, add its
 - left out: Ikebukuro West Gate Park (2000) [tv:4939] - Drama, Crime, Comedy, Action & Adventure, Mystery
 - left out: Money Trap (2026) [tv:320754] - Comedy, Crime, Action & Adventure
 
-## Netflix · Animation Movies (movie) - 145 kept of 148 looked at
+## Netflix · Animation Movies (movie) - 148 kept of 148 looked at
 - kept (not its first genre): The Super Mario Galaxy Movie (2026) - Family, Comedy, Adventure, Fantasy, Animation
 - kept (not its first genre): Swapped (2026) - Adventure, Animation, Family, Fantasy
 - kept (not its first genre): KPop Demon Hunters (2025) - Fantasy, Music, Comedy, Animation
@@ -81,9 +81,9 @@ The best-known titles each rail leaves out (by vote count). To keep one, add its
 - kept (not its first genre): Flushed Away (2006) - Adventure, Animation, Comedy, Family
 - kept (not its first genre): Despicable Me 3 (2017) - Action, Animation, Comedy, Family, Adventure
 - kept (not its first genre): Sausage Party (2016) - Adventure, Animation, Comedy, Fantasy
-- kept (not its first genre): Smurfs: The Lost Village (2017) - Family, Comedy, Adventure, Animation, Fantasy
+- kept (not its first genre): Chicken Run: Dawn of the Nugget (2023) - Family, Animation, Adventure, Comedy
 - kept (not its first genre): Gabby's Dollhouse: The Movie (2025) - Adventure, Animation, Comedy, Family, Fantasy
-- kept (not its first genre): In Your Dreams (2025) - Adventure, Animation, Comedy, Family, Fantasy
+- kept (not its first genre): Smurfs: The Lost Village (2017) - Family, Comedy, Adventure, Animation, Fantasy
 
 ## Netflix · Animation Series (series) - 209 kept of 211 looked at
 - kept (not its first genre): Teenage Mutant Ninja Turtles (2012) - Kids, Animation, Action & Adventure, Sci-Fi & Fantasy, Comedy
@@ -123,8 +123,8 @@ The best-known titles each rail leaves out (by vote count). To keep one, add its
 - kept (not its first genre): One Piece (1999) - Action & Adventure, Comedy, Animation
 - kept (not its first genre): TIGER & BUNNY (2011) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy
 - kept (not its first genre): Mobile Suit Gundam SEED (2002) - Action & Adventure, Animation, Sci-Fi & Fantasy, War & Politics
-- kept (not its first genre): Neon Genesis Evangelion (1995) - Sci-Fi & Fantasy, Animation, Drama
 - kept (not its first genre): Kenichi: The Mightiest Disciple (2006) - Action & Adventure, Animation, Comedy
+- kept (not its first genre): Neon Genesis Evangelion (1995) - Sci-Fi & Fantasy, Animation, Drama
 - kept (not its first genre): My Hero Academia (2016) - Action & Adventure, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): Record of Ragnarok (2021) - Action & Adventure, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): LAST HOPE (2018) - Drama, Animation, Action & Adventure, Sci-Fi & Fantasy
@@ -705,7 +705,7 @@ The best-known titles each rail leaves out (by vote count). To keep one, add its
 - left out: They Cloned Tyrone (2023) [movie:736769] - Comedy, Sci-Fi, Mystery
 - left out: Poison (2023) [movie:1172676] - Comedy, Drama, Thriller
 
-## Netflix · Mystery & Thriller Series (series) - 300 kept of 386 looked at
+## Netflix · Mystery & Thriller Series (series) - 300 kept of 387 looked at
 - kept (not its first genre): C.I.D. (1998) - Action & Adventure, Crime, Drama, Mystery
 - kept (not its first genre): The Blacklist (2013) - Drama, Crime, Mystery
 - kept (not its first genre): Stranger Things (2016) - Action & Adventure, Mystery, Sci-Fi & Fantasy
@@ -739,6 +739,7 @@ The best-known titles each rail leaves out (by vote count). To keep one, add its
 - left out: Exhibit A (2019) [tv:90725] - Crime, Documentary, Mystery
 - left out: Light of My Lion (2024) [tv:271336] - Drama, Family, Mystery
 - left out: Ties of Shooting Stars (2008) [tv:7803] - Comedy, Family, Mystery
+- left out: All the Love Our Hearts Carry (2026) [tv:233732] - Drama
 
 ## Netflix · Romance Movies (movie) - 300 kept of 420 looked at
 - kept (not its first genre): Love Actually (2003) - Comedy, Romance, Drama
@@ -988,8 +989,8 @@ The best-known titles each rail leaves out (by vote count). To keep one, add its
 - left out: Pillion (2025) [movie:1287141] - Romance, Drama, Comedy
 - left out: Game Change (2012) [movie:91010] - TV Movie, Drama, Comedy, History
 - left out: Unpregnant (2020) [movie:632666] - Drama, Comedy
-- left out: My Life as a Dog (1985) [movie:8816] - Drama, Comedy
 - left out: Tony (2026) [movie:1329016] - Drama, Comedy
+- left out: My Life as a Dog (1985) [movie:8816] - Drama, Comedy
 - left out: A Summer's Tale (1996) [movie:37563] - Romance, Drama, Comedy
 - left out: A Day in the Country (1946) [movie:43878] - Drama, Romance, Comedy
 - left out: Madea's Witness Protection (2012) [movie:103370] - Drama, Comedy, Crime
@@ -1070,9 +1071,9 @@ The best-known titles each rail leaves out (by vote count). To keep one, add its
 - kept (not its first genre): Deadwood (2004) - Western, Crime, Drama
 - kept (not its first genre): The Deuce (2017) - Drama, Crime
 - kept (not its first genre): The Penguin (2024) - Drama, Crime
+- kept (not its first genre): Vivant (2023) - Drama, Crime
 - kept (not its first genre): Perry Mason (2020) - Drama, Mystery, Crime
 - kept (not its first genre): Watchmen (2019) - Drama, Crime, Sci-Fi & Fantasy, Mystery
-- kept (not its first genre): Vivant (2023) - Drama, Crime
 - kept (not its first genre): Pennyworth: The Origin of Batman's Butler (2019) - Drama, Crime
 - kept (not its first genre): The Outsider (2020) - Drama, Mystery, Crime
 - kept (not its first genre): Mare of Easttown (2021) - Drama, Crime, Mystery
@@ -1125,8 +1126,8 @@ The best-known titles each rail leaves out (by vote count). To keep one, add its
 - left out: Three Colors: White (1994) [movie:109] - Comedy, Drama, Mystery
 - left out: Four Christmases (2008) [movie:12193] - Comedy, Romance, Drama
 - left out: Amarcord (1973) [movie:7857] - Comedy, Drama
-- left out: Night on Earth (1991) [movie:339] - Comedy, Drama
 - left out: The Invite (2026) [movie:950028] - Comedy, Drama, Romance
+- left out: Night on Earth (1991) [movie:339] - Comedy, Drama
 - left out: Coffee and Cigarettes (2004) [movie:883] - Comedy, Drama
 - left out: The Circus (1928) [movie:28978] - Comedy, Drama, Romance
 - left out: Goodbye Christopher Robin (2017) [movie:418680] - Family, History, Drama
@@ -1466,8 +1467,8 @@ The best-known titles each rail leaves out (by vote count). To keep one, add its
 - kept (not its first genre): See No Evil (2015) - Crime, Documentary
 - kept (not its first genre): House Hunters (1999) - Reality, Documentary
 - kept (not its first genre): People Magazine Investigates (2016) - Crime, Documentary
-- kept (not its first genre): Your Worst Nightmare (2014) - Crime, Documentary
 - kept (not its first genre): How To with John Wilson (2020) - Comedy, Documentary
+- kept (not its first genre): Your Worst Nightmare (2014) - Crime, Documentary
 
 ## HBO Max · Nature Docuseries (series) - 21 kept of 21 looked at
 
@@ -1650,8 +1651,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - left out: Murderbot (2025) [tv:241554] - Comedy, Drama, Sci-Fi & Fantasy
 - left out: The Studio (2025) [tv:247767] - Comedy, Drama
 - left out: Acapulco (2021) [tv:133727] - Comedy, Drama
-- left out: Physical (2021) [tv:119181] - Comedy, Drama
 - left out: Stick (2025) [tv:248830] - Comedy, Drama
+- left out: Physical (2021) [tv:119181] - Comedy, Drama
 - left out: Small Prophets (2026) [tv:312693] - Comedy, Drama, Mystery
 - left out: Love You to Death (2025) [tv:230365] - Comedy, Drama
 
@@ -1822,7 +1823,7 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - left out: The Return of Sherlock Holmes (1986) [tv:325386] - Mystery, Crime, Drama
 - left out: Mystic (2020) [tv:115101] - Family, Drama, Action & Adventure
 
-## Prime Video · Animation Movies (movie) - 175 kept of 180 looked at
+## Prime Video · Animation Movies (movie) - 180 kept of 180 looked at
 - kept (not its first genre): The Wild Robot (2024) - Family, Animation, Sci-Fi, Adventure
 - kept (not its first genre): The Addams Family (2019) - Family, Animation, Comedy, Fantasy
 - kept (not its first genre): Migration (2023) - Family, Comedy, Adventure, Animation
@@ -1832,12 +1833,12 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - kept (not its first genre): My Little Pony: The Movie (2017) - Family, Animation, Adventure, Fantasy
 - kept (not its first genre): Shaun the Sheep Movie (2015) - Family, Animation, Comedy, Adventure
 - kept (not its first genre): The Wild (2006) - Action, Adventure, Animation, Comedy, Family
-- kept (not its first genre): TMNT (2007) - Adventure, Animation, Comedy, Family
+- kept (not its first genre): Missing Link (2019) - Family, Animation, Comedy, Adventure, Action
 - kept (not its first genre): The Secret of NIMH (1982) - Adventure, Animation, Family, Fantasy, Mystery, Sci-Fi
-- kept (not its first genre): The Son of Bigfoot (2017) - Family, Animation, Comedy, Adventure, Sci-Fi
-- kept (not its first genre): FernGully: The Last Rainforest (1992) - Family, Fantasy, Animation, Adventure
-- kept (not its first genre): A Turtle's Tale 2: Sammy's Escape from Paradise (2012) - Adventure, Animation, Family
+- kept (not its first genre): TMNT (2007) - Adventure, Animation, Comedy, Family
 - kept (not its first genre): Osmosis Jones (2001) - Action, Adventure, Animation, Comedy, Family, Sci-Fi
+- kept (not its first genre): FernGully: The Last Rainforest (1992) - Family, Fantasy, Animation, Adventure
+- kept (not its first genre): Barbie: A Fashion Fairytale (2010) - Family, Animation
 
 ## Prime Video · Animation Series (series) - 148 kept of 148 looked at
 - kept (not its first genre): Batman: The Animated Series (1992) - Action & Adventure, Animation, Drama, Mystery
@@ -1860,8 +1861,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - kept (not its first genre): Little Nemo: Adventures in Slumberland (1989) - Adventure, Animation, Family, Fantasy
 - kept (not its first genre): Memories (1995) - Fantasy, Animation, Sci-Fi
 - kept (not its first genre): Resident Evil: Damnation (2012) - Action, Animation, Sci-Fi, Horror
-- kept (not its first genre): Ghost in the Shell: The New Movie (2015) - Sci-Fi, Animation
 - kept (not its first genre): Yu-Gi-Oh!: The Dark Side of Dimensions (2016) - Adventure, Animation, Action, Fantasy
+- kept (not its first genre): Ghost in the Shell: The New Movie (2015) - Sci-Fi, Animation
 - kept (not its first genre): Metal Skin Panic MADOX-01 (1987) - Sci-Fi, Action, Comedy, Animation
 - kept (not its first genre): Demon City Shinjuku (1988) - Action, Fantasy, Animation, Horror
 - kept (not its first genre): Digimon Adventure tri. Part 3: Confession (2016) - Adventure, Action, Animation, Family, Fantasy, Sci-Fi
@@ -2211,8 +2212,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - kept (not its first genre): Elf (2003) - Comedy, Family, Fantasy
 - kept (not its first genre): It's a Wonderful Life (1946) - Drama, Family, Fantasy
 - kept (not its first genre): Sonic the Hedgehog 3 (2024) - Action, Sci-Fi, Comedy, Family
-- kept (not its first genre): Wonka (2023) - Comedy, Family, Fantasy
 - kept (not its first genre): Miracle on 34th Street (1947) - Comedy, Drama, Family
+- kept (not its first genre): Wonka (2023) - Comedy, Family, Fantasy
 - kept (not its first genre): Paddington (2014) - Comedy, Adventure, Family
 - kept (not its first genre): Candy Cane Lane (2023) - Comedy, Fantasy, Family
 - kept (not its first genre): Lucy Shimmers and the Prince of Peace (2020) - Drama, Family
@@ -2305,8 +2306,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - left out: The Little Vampire (2000) [movie:24100] - Family, Adventure, Comedy, Fantasy
 - left out: Hostile (2018) [movie:461992] - Drama, Horror, Romance, Sci-Fi
 - left out: Project Silence (2024) [movie:726139] - Thriller, Action, Horror, Sci-Fi, Adventure
-- left out: Double Dragon (1994) [movie:2436] - Action, Adventure, Comedy, Fantasy, Sci-Fi
 - left out: The Man with the Bag (2026) [movie:1137888] - Family, Comedy, Action, Fantasy
+- left out: Double Dragon (1994) [movie:2436] - Action, Adventure, Comedy, Fantasy, Sci-Fi
 - left out: Sharknado 5: Global Swarming (2017) [movie:438970] - Action, Comedy, Horror, Sci-Fi, TV Movie
 - left out: Forbidden Empire (2014) [movie:208763] - Thriller, Adventure, Mystery, Fantasy
 - left out: The Last Sharknado: It's About Time (2018) [movie:523849] - Action, Comedy, Horror, Sci-Fi, TV Movie
@@ -2560,12 +2561,12 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - kept (not its first genre): Zappa (2020) - Music, Documentary
 - kept (not its first genre): Prince: Sign 'o' the Times (1987) - Music, Documentary
 - kept (not its first genre): The Aristocrats (2005) - Comedy, Documentary
+- kept (not its first genre): The Wild Blue Yonder (2005) - Sci-Fi, Documentary, Drama, Comedy
 - kept (not its first genre): Joe Strummer: The Future Is Unwritten (2007) - Music, Documentary
 - kept (not its first genre): Cartel Land (2015) - Drama, Documentary
 - kept (not its first genre): The Nightmare (2015) - Horror, Documentary
 - kept (not its first genre): Kevin Hart: What Now? (2016) - Comedy, Documentary, TV Movie
 - kept (not its first genre): An Honest Liar (2014) - History, Comedy, Documentary
-- kept (not its first genre): The Wild Blue Yonder (2005) - Sci-Fi, Documentary, Drama, Comedy
 - kept (not its first genre): Justin Bieber: Our World (2021) - Music, Documentary
 - kept (not its first genre): Score: A Film Music Documentary (2017) - Music, Documentary
 - kept (not its first genre): Lessons of Darkness (1992) - War, Documentary, TV Movie
@@ -2736,9 +2737,9 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - kept (not its first genre): Star Wars Rebels (2014) - Action & Adventure, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): DuckTales (2017) - Family, Comedy, Animation
 - kept (not its first genre): Solar Opposites (2020) - Comedy, Animation, Sci-Fi & Fantasy
+- kept (not its first genre): Marvel's Avengers (2013) - Action & Adventure, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): Sofia the First (2013) - Family, Animation, Kids
 - kept (not its first genre): The Cleveland Show (2009) - Comedy, Animation
-- kept (not its first genre): Marvel's Avengers (2013) - Action & Adventure, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): X-Men (1992) - Kids, Sci-Fi & Fantasy, Animation, Action & Adventure
 - kept (not its first genre): Goof Troop (1992) - Comedy, Kids, Animation
 - kept (not its first genre): Big Hero 6 The Series (2017) - Action & Adventure, Animation, Comedy, Family, Sci-Fi & Fantasy
@@ -2923,8 +2924,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - kept (not its first genre): Edward Scissorhands (1990) - Fantasy, Drama, Romance
 - kept (not its first genre): The Santa Clause (1994) - Fantasy, Drama, Comedy, Family
 - kept (not its first genre): Bridge to Terabithia (2007) - Adventure, Drama, Family
-- kept (not its first genre): Murder on the Orient Express (2017) - Mystery, Drama, Crime
 - kept (not its first genre): Miracle on 34th Street (1994) - Fantasy, Drama, Family
+- kept (not its first genre): Murder on the Orient Express (2017) - Mystery, Drama, Crime
 - kept (not its first genre): Ghost in the Shell (2017) - Sci-Fi, Drama, Action
 - kept (not its first genre): Exodus: Gods and Kings (2014) - Adventure, Drama, Action
 - kept (not its first genre): Big (1988) - Fantasy, Drama, Comedy
@@ -3003,18 +3004,18 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - kept (not its first genre): Home Alone (1990) - Comedy, Family
 - kept (not its first genre): Home Alone 2: Lost in New York (1992) - Comedy, Family, Adventure
 - kept (not its first genre): The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005) - Adventure, Family, Fantasy
-- kept (not its first genre): The Muppet Christmas Carol (1992) - Music, Comedy, Family, Fantasy, Drama
-- kept (not its first genre): Cinderella (2015) - Romance, Fantasy, Family, Drama
 - kept (not its first genre): Home Alone 3 (1997) - Comedy, Family
-- kept (not its first genre): Miracle on 34th Street (1947) - Comedy, Drama, Family
+- kept (not its first genre): The Muppet Christmas Carol (1992) - Music, Comedy, Family, Fantasy, Drama
 - kept (not its first genre): The Santa Clause (1994) - Fantasy, Drama, Comedy, Family
+- kept (not its first genre): Cinderella (2015) - Romance, Fantasy, Family, Drama
+- kept (not its first genre): Miracle on 34th Street (1947) - Comedy, Drama, Family
 - kept (not its first genre): Night at the Museum: Secret of the Tomb (2014) - Adventure, Comedy, Fantasy, Family
 - kept (not its first genre): The Sound of Music (1965) - Drama, Family, Music, Romance
 - kept (not its first genre): Night at the Museum (2006) - Fantasy, Family, Comedy
 - kept (not its first genre): Maleficent (2014) - Fantasy, Adventure, Action, Family, Romance
 - kept (not its first genre): Aladdin (2019) - Adventure, Fantasy, Romance, Family
 - kept (not its first genre): Bridge to Terabithia (2007) - Adventure, Drama, Family
-- kept (not its first genre): Percy Jackson & the Olympians: The Lightning Thief (2010) - Adventure, Fantasy, Family
+- kept (not its first genre): Miracle on 34th Street (1994) - Fantasy, Drama, Family
 - left out: The Haunted Mansion (2003) [movie:10756] - Thriller, Fantasy, Comedy, Family, Mystery
 - left out: Turner & Hooch (1989) [movie:6951] - Action, Comedy, Thriller, Crime, Family
 - left out: Muppets Most Wanted (2014) [movie:145220] - Comedy, Adventure, Crime, Family
@@ -3310,8 +3311,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - kept (not its first genre): The Incredible Dr. Pol (2011) - Reality, Documentary
 - kept (not its first genre): Cold Case Files (1999) - Crime, Mystery, Documentary
 - kept (not its first genre): Cold Case Files (2017) - Crime, Mystery, Documentary
-- kept (not its first genre): The Perfect Murder (2014) - Crime, Documentary
 - kept (not its first genre): American Monster (2016) - Crime, Documentary
+- kept (not its first genre): The Perfect Murder (2014) - Crime, Documentary
 
 ## Disney+ · Nature Documentary Movies (movie) - 24 kept of 24 looked at
 
@@ -3329,8 +3330,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - kept (not its first genre): Running Wild with Bear Grylls (2014) - Action & Adventure, Reality
 - kept (not its first genre): Holiday Baking Championship (2014) - Family, Reality
 - kept (not its first genre): Hoarders (2009) - Documentary, Reality, Drama
-- kept (not its first genre): Brain Games (2011) - Documentary, Comedy, Reality
 - kept (not its first genre): 7 Little Johnstons (2015) - Comedy, Family, Reality
+- kept (not its first genre): Brain Games (2011) - Documentary, Comedy, Reality
 - kept (not its first genre): Expedition X (2020) - Mystery, Reality
 - kept (not its first genre): Bizarre Foods with Andrew Zimmern (2007) - Documentary, Reality
 
@@ -3435,8 +3436,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 ## Hulu · Anime Series (series) - 188 kept of 188 looked at
 - kept (not its first genre): Bleach (2004) - Action & Adventure, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): Ranma ½ (1989) - Comedy, Action & Adventure, Animation, Sci-Fi & Fantasy
-- kept (not its first genre): Mushoku Tensei: Jobless Reincarnation (2021) - Action & Adventure, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): One Piece (1999) - Action & Adventure, Comedy, Animation
+- kept (not its first genre): Mushoku Tensei: Jobless Reincarnation (2021) - Action & Adventure, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): Sailor Moon (1992) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy, Kids
 - kept (not its first genre): Yu-Gi-Oh! Arc-V (2014) - Action & Adventure, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): Durarara!! (2010) - Action & Adventure, Animation, Drama, Mystery, Crime
@@ -3584,8 +3585,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 
 ## Hulu · Crime Series (series) - 199 kept of 214 looked at
 - kept (not its first genre): Tracker (2024) - Drama, Crime
-- kept (not its first genre): CSI: Miami (2002) - Drama, Mystery, Crime
 - kept (not its first genre): 24 (2001) - Action & Adventure, Drama, Crime
+- kept (not its first genre): CSI: Miami (2002) - Drama, Mystery, Crime
 - kept (not its first genre): Castle (2009) - Drama, Crime
 - kept (not its first genre): The X-Files (1993) - Mystery, Sci-Fi & Fantasy, Crime
 - kept (not its first genre): Prison Break (2005) - Action & Adventure, Crime, Drama
@@ -3614,7 +3615,7 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - left out: Obsession: Dark Desires (2014) [tv:47986] - Drama, Documentary, Crime, Reality
 - left out: Nightwatch (2015) [tv:64559] - Reality, Documentary, Crime
 
-## Hulu · Drama Movies (movie) - 214 kept of 308 looked at
+## Hulu · Drama Movies (movie) - 214 kept of 309 looked at
 - kept (not its first genre): The Martian (2015) - Sci-Fi, Drama, Adventure
 - kept (not its first genre): Edward Scissorhands (1990) - Fantasy, Drama, Romance
 - kept (not its first genre): Cast Away (2000) - Adventure, Drama
@@ -3707,8 +3708,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - kept (not its first genre): A Christmas Story (1983) - Comedy, Family
 - kept (not its first genre): Miracle on 34th Street (1994) - Fantasy, Drama, Family
 - kept (not its first genre): Night at the Museum: Battle of the Smithsonian (2009) - Adventure, Fantasy, Action, Comedy, Family
-- kept (not its first genre): The Santa Clause 2 (2002) - Fantasy, Comedy, Family
 - kept (not its first genre): Home Alone 4 (2002) - Comedy, Family, TV Movie
+- kept (not its first genre): The Santa Clause 2 (2002) - Fantasy, Comedy, Family
 - kept (not its first genre): Mrs. Doubtfire (1993) - Comedy, Drama, Family
 - kept (not its first genre): The Chronicles of Narnia: The Voyage of the Dawn Treader (2010) - Adventure, Family, Fantasy
 - kept (not its first genre): Paddington in Peru (2024) - Adventure, Comedy, Family
@@ -4139,8 +4140,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - left out: The Love Boat (1977) [tv:1823] - Drama, Comedy
 - left out: Elsbeth (2024) [tv:226285] - Crime, Drama, Comedy
 - left out: 68 Whiskey (2020) [tv:88947] - Drama, Comedy
-- left out: SpongeBob DocuPants (2020) [tv:121021] - Documentary, Family, Comedy
 - left out: Diarra from Detroit (2024) [tv:247796] - Drama, Crime, Comedy, Mystery
+- left out: SpongeBob DocuPants (2020) [tv:121021] - Documentary, Family, Comedy
 - left out: Single Ladies (2011) [tv:39640] - Drama, Comedy
 
 ## Paramount+ · Romantic Comedy Movies (movie) - 64 kept of 78 looked at
@@ -4258,8 +4259,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 ## Paramount+ · Drama Series (series) - 152 kept of 174 looked at
 - kept (not its first genre): NCIS (2003) - Crime, Drama, Action & Adventure
 - kept (not its first genre): Criminal Minds (2005) - Crime, Drama, Mystery
-- kept (not its first genre): Tulsa King (2022) - Crime, Drama, Comedy
 - kept (not its first genre): CSI: Crime Scene Investigation (2000) - Crime, Drama, Mystery
+- kept (not its first genre): Tulsa King (2022) - Crime, Drama, Comedy
 - kept (not its first genre): MobLand (2025) - Crime, Drama
 - kept (not its first genre): Dexter (2006) - Crime, Drama, Mystery
 - kept (not its first genre): Blue Bloods (2010) - Crime, Drama
@@ -4389,8 +4390,8 @@ EMPTY gen-streaming-services-apple-tv-romantic-comedy-series
 - kept (not its first genre): Coach Carter (2005) - Drama, History
 - kept (not its first genre): We Were Soldiers (2002) - Action, History, War
 - kept (not its first genre): Shakespeare in Love (1998) - Romance, History, Comedy, Drama
-- kept (not its first genre): Bob Marley: One Love (2024) - Music, History, Drama
 - kept (not its first genre): Queen of the Desert (2015) - Drama, Adventure, History
+- kept (not its first genre): Bob Marley: One Love (2024) - Music, History, Drama
 - left out: Tropic Thunder (2008) [movie:7446] - Comedy, War, Action, Adventure
 - left out: Dear John (2010) [movie:22971] - Drama, Romance, War
 - left out: The English Patient (1996) [movie:409] - Drama, Romance, War
@@ -4660,8 +4661,8 @@ EMPTY gen-streaming-services-paramount-nature-docuseries
 - left out: Kill the Jockey (2024) [movie:1104937] - Comedy, Crime, Drama
 - left out: Ga-ga: Glory to the Heroes (1986) [movie:91691] - Sci-Fi, Comedy, Drama
 - left out: Hannah Takes the Stairs (2007) [movie:5761] - Comedy, Drama, Romance
-- left out: Mother, Couch (2024) [movie:1032642] - Comedy, Drama
 - left out: The Forest for the Trees (2004) [movie:6443] - Comedy, Drama
+- left out: Mother, Couch (2024) [movie:1032642] - Comedy, Drama
 - left out: Sexual Drive (2021) [movie:778663] - Comedy, Drama
 - left out: El Planeta (2021) [movie:776536] - Comedy, Drama
 - left out: The Magic Gloves (2003) [movie:126104] - Comedy, Drama
@@ -4839,9 +4840,9 @@ EMPTY gen-streaming-services-mubi-family-movies
 - kept (not its first genre): SPY x FAMILY (2022) - Animation, Action & Adventure, Comedy
 - kept (not its first genre): Lupin the 3rd (1971) - Animation, Action & Adventure, Sci-Fi & Fantasy
 - kept (not its first genre): Fullmetal Alchemist: Brotherhood (2009) - Animation, Action & Adventure, Sci-Fi & Fantasy, Drama
+- kept (not its first genre): Yu Yu Hakusho (1992) - Animation, Action & Adventure, Sci-Fi & Fantasy
 - kept (not its first genre): Hell's Paradise (2023) - Animation, Action & Adventure, Sci-Fi & Fantasy
 - kept (not its first genre): High School DxD (2012) - Animation, Action & Adventure, Comedy, Sci-Fi & Fantasy
-- kept (not its first genre): Yu Yu Hakusho (1992) - Animation, Action & Adventure, Sci-Fi & Fantasy
 - kept (not its first genre): Strike the Blood (2013) - Animation, Action & Adventure, Sci-Fi & Fantasy
 - kept (not its first genre): A Certain Scientific Railgun (2009) - Animation, Action & Adventure, Comedy, Sci-Fi & Fantasy
 - left out: Attack on Titan (2013) [tv:1429] - Animation, Sci-Fi & Fantasy, Action & Adventure
@@ -4897,9 +4898,9 @@ EMPTY gen-streaming-services-mubi-family-movies
 - kept (not its first genre): Sword of the Stranger (2007) - Action, Animation, History
 
 ## Crunchyroll · Anime Series (series) - 300 kept of 380 looked at
+- kept (not its first genre): One Piece (1999) - Action & Adventure, Comedy, Animation
 - kept (not its first genre): Kingdom (2012) - Action & Adventure, Animation, Drama
 - kept (not its first genre): Mushoku Tensei: Jobless Reincarnation (2021) - Action & Adventure, Animation, Sci-Fi & Fantasy
-- kept (not its first genre): One Piece (1999) - Action & Adventure, Comedy, Animation
 - kept (not its first genre): Cardfight!! Vanguard (2011) - Action & Adventure, Animation, Comedy
 - kept (not its first genre): Saint Seiya Omega (2012) - Sci-Fi & Fantasy, Animation, Action & Adventure
 - kept (not its first genre): Golden Kamuy (2018) - Action & Adventure, Animation, Comedy
@@ -4967,9 +4968,9 @@ EMPTY gen-streaming-services-mubi-family-movies
 - kept (not its first genre): Natsume's Book of Friends (2008) - Animation, Sci-Fi & Fantasy
 - kept (not its first genre): Fullmetal Alchemist: Brotherhood (2009) - Animation, Action & Adventure, Sci-Fi & Fantasy, Drama
 - kept (not its first genre): Urusei Yatsura (1981) - Animation, Comedy, Sci-Fi & Fantasy, Drama
+- kept (not its first genre): Yu Yu Hakusho (1992) - Animation, Action & Adventure, Sci-Fi & Fantasy
 - kept (not its first genre): Hell's Paradise (2023) - Animation, Action & Adventure, Sci-Fi & Fantasy
 - kept (not its first genre): The Ancient Magus' Bride (2017) - Animation, Drama, Sci-Fi & Fantasy
-- kept (not its first genre): Yu Yu Hakusho (1992) - Animation, Action & Adventure, Sci-Fi & Fantasy
 - kept (not its first genre): Swallowed Star (2020) - Animation, Sci-Fi & Fantasy, Action & Adventure
 - left out: High School DxD (2012) [tv:45950] - Animation, Action & Adventure, Comedy, Sci-Fi & Fantasy
 - left out: Dr. STONE (2019) [tv:86031] - Animation, Action & Adventure, Comedy, Sci-Fi & Fantasy
@@ -5008,11 +5009,11 @@ EMPTY gen-streaming-services-mubi-family-movies
 - kept (not its first genre): Tokyo Gore Police (2008) - Horror, Action, Sci-Fi
 - kept (not its first genre): Frankenhooker (1990) - Comedy, Horror, Sci-Fi
 - kept (not its first genre): A Chinese Ghost Story III (1991) - Action, Comedy, Fantasy
-- kept (not its first genre): V/H/S/Beyond (2024) - Horror, Sci-Fi, Thriller
 - kept (not its first genre): A Dark Song (2016) - Horror, Fantasy, Mystery
 - kept (not its first genre): The Company of Wolves (1984) - Horror, Fantasy
 - kept (not its first genre): The Survivalist (2015) - Drama, Sci-Fi, Thriller
 - kept (not its first genre): Bad Moon (1996) - Horror, Fantasy
+- kept (not its first genre): The Innocents (2021) - Horror, Drama, Fantasy
 - left out: The Room (2019) [movie:582913] - Horror, Drama, Mystery, Sci-Fi
 - left out: The Toxic Avenger (1984) [movie:15239] - Action, Comedy, Horror, Sci-Fi
 - left out: Body Bags (1993) [movie:31578] - TV Movie, Horror
@@ -5473,9 +5474,9 @@ EMPTY gen-streaming-services-discovery-reality-series
 - kept (not its first genre): Boruto: Naruto the Movie (2015) - Adventure, Action, Animation, Comedy, Fantasy
 - kept (not its first genre): Ninja Scroll (1993) - Fantasy, Animation, Action, Horror
 - kept (not its first genre): Pokémon Ranger and the Temple of the Sea (2006) - Family, Animation, Action, Adventure, Fantasy, Sci-Fi
+- kept (not its first genre): Yu-Gi-Oh!: The Dark Side of Dimensions (2016) - Adventure, Animation, Action, Fantasy
 - kept (not its first genre): Pokémon 3: The Movie (2000) - Adventure, Fantasy, Animation, Action, Family
 - kept (not its first genre): Pokémon: Jirachi Wish Maker (2003) - Family, Action, Animation, Adventure, Fantasy, Sci-Fi
-- kept (not its first genre): Yu-Gi-Oh!: The Dark Side of Dimensions (2016) - Adventure, Animation, Action, Fantasy
 - kept (not its first genre): Metal Skin Panic MADOX-01 (1987) - Sci-Fi, Action, Comedy, Animation
 - left out: Neon Genesis Evangelion: The End of Evangelion (1997) [movie:18491] - Animation, Sci-Fi, Drama, Fantasy, Action
 - left out: Pokémon: The First Movie (1998) [movie:10228] - Animation, Family, Adventure, Fantasy, Action
@@ -5684,8 +5685,8 @@ EMPTY gen-streaming-services-discovery-reality-series
 - kept (not its first genre): FROM (2022) - Mystery, Drama, Sci-Fi & Fantasy
 - kept (not its first genre): Doctor Who (1963) - Drama, Action & Adventure, Sci-Fi & Fantasy
 - kept (not its first genre): Doctor Who (2005) - Action & Adventure, Drama, Sci-Fi & Fantasy
-- kept (not its first genre): The Lord of the Rings: The Rings of Power (2022) - Action & Adventure, Sci-Fi & Fantasy
 - kept (not its first genre): The Flash (2014) - Drama, Sci-Fi & Fantasy
+- kept (not its first genre): The Lord of the Rings: The Rings of Power (2022) - Action & Adventure, Sci-Fi & Fantasy
 - kept (not its first genre): The X-Files (1993) - Mystery, Sci-Fi & Fantasy, Crime
 - kept (not its first genre): American Horror Story (2011) - Drama, Mystery, Sci-Fi & Fantasy
 - kept (not its first genre): The Walking Dead (2010) - Action & Adventure, Drama, Sci-Fi & Fantasy
@@ -5932,6 +5933,7 @@ EMPTY gen-streaming-services-discovery-reality-series
 - left out: Glitter Force Doki Doki (2013) [tv:75086] - Animation, Action & Adventure, Comedy, Family, Kids, Sci-Fi & Fantasy
 - left out: Gun x Sword (2005) [tv:31706] - Animation, Western, Drama, Action & Adventure, Sci-Fi & Fantasy
 - left out: Shugo Chara! (2007) [tv:14451] - Animation, Comedy, Kids, Drama, Action & Adventure, Sci-Fi & Fantasy
+- left out: Transformers: Cybertron (2005) [tv:10085] - Animation, Action & Adventure, Kids
 
 ## Sci-Fi & Fantasy · Top Rated Anime Movies (movie) - 128 kept of 155 looked at
 - kept (not its first genre): Princess Mononoke (1997) - Adventure, Fantasy, Animation
@@ -6059,7 +6061,7 @@ EMPTY gen-streaming-services-discovery-reality-series
 - left out: Onyx the Fortuitous and the Talisman of Souls (2023) [movie:929230] - Comedy, Horror
 - left out: Place of Bones (2024) [movie:1080249] - Western, Thriller, Horror, Action
 
-## Horror · Popular Movies (movie) - 500 kept of 680 looked at
+## Horror · Popular Movies (movie) - 500 kept of 700 looked at
 - kept (not its first genre): World War Z (2013) - Action, Horror, Sci-Fi
 - kept (not its first genre): Get Out (2017) - Mystery, Thriller, Horror
 - kept (not its first genre): Gremlins (1984) - Fantasy, Horror, Comedy
@@ -6067,14 +6069,14 @@ EMPTY gen-streaming-services-discovery-reality-series
 - kept (not its first genre): Black Swan (2010) - Drama, Thriller, Horror
 - kept (not its first genre): Scream (1996) - Crime, Horror, Mystery
 - kept (not its first genre): Constantine (2005) - Fantasy, Action, Horror
-- kept (not its first genre): The Hunt (2020) - Action, Thriller, Horror
 - kept (not its first genre): Annihilation (2018) - Sci-Fi, Horror
+- kept (not its first genre): Onslaught (2026) - Action, Horror, Thriller
+- kept (not its first genre): The Meg (2018) - Action, Sci-Fi, Horror
+- kept (not its first genre): The Hunt (2020) - Action, Thriller, Horror
 - kept (not its first genre): The Bride! (2026) - Sci-Fi, Horror, Fantasy
 - kept (not its first genre): Bram Stoker's Dracula (1992) - Romance, Horror
 - kept (not its first genre): Resident Evil: Welcome to Raccoon City (2021) - Action, Horror, Sci-Fi
 - kept (not its first genre): A Quiet Place Part II (2021) - Sci-Fi, Thriller, Horror
-- kept (not its first genre): Longlegs (2024) - Crime, Horror, Mystery
-- kept (not its first genre): Sleepy Hollow (1999) - Fantasy, Mystery, Horror
 - left out: Zombieland (2009) [movie:19908] - Comedy, Horror
 - left out: The Mummy (2017) [movie:282035] - Fantasy, Thriller, Action, Adventure, Horror
 - left out: The Menu (2022) [movie:593643] - Comedy, Horror
@@ -6240,6 +6242,7 @@ EMPTY gen-streaming-services-discovery-reality-series
 ## Mystery & Thriller · New Movies (movie) - 500 kept of 700 looked at
 - kept (not its first genre): Paper Tiger (2026) - Crime, Drama, Thriller
 - kept (not its first genre): Best Pancakes in the County (2026) - Action, Thriller, Crime
+- kept (not its first genre): Victorian Psycho (2026) - Horror, Thriller
 - kept (not its first genre): How to Rob a Bank (2026) - Action, Crime, Thriller
 - kept (not its first genre): The Last Temptation of Becky (2026) - Action, Horror, Thriller
 - kept (not its first genre): Model Citizen (2026) - Crime, Sci-Fi, Thriller
@@ -6252,7 +6255,6 @@ EMPTY gen-streaming-services-discovery-reality-series
 - kept (not its first genre): The Social Reckoning (2026) - Drama, Thriller
 - kept (not its first genre): The Night Driver (2026) - Action, Thriller, Horror
 - kept (not its first genre): Stream of Terror (2026) - Horror, Thriller
-- kept (not its first genre): Beware Boiúna (2026) - Adventure, Horror, Thriller
 - left out: The Gorge (2025) [movie:950396] - Romance, Sci-Fi, Thriller
 - left out: The Sheep Detectives (2026) [movie:1301421] - Comedy, Crime, Mystery
 - left out: Novocaine (2025) [movie:1195506] - Action, Comedy, Thriller
@@ -6325,8 +6327,8 @@ EMPTY gen-streaming-services-discovery-reality-series
 - kept (not its first genre): Clayface (2026) - Horror, Thriller, Sci-Fi
 - kept (not its first genre): How to Rob a Bank (2026) - Action, Crime, Thriller
 - kept (not its first genre): War of the Worlds (2025) - Sci-Fi, Thriller
-- kept (not its first genre): The Dark Knight (2008) - Action, Thriller, Crime
 - kept (not its first genre): Paper Tiger (2026) - Crime, Drama, Thriller
+- kept (not its first genre): The Dark Knight (2008) - Action, Thriller, Crime
 - kept (not its first genre): Obsession (2026) - Horror, Thriller
 - kept (not its first genre): Heart of the Beast (2026) - Adventure, Thriller
 - kept (not its first genre): Fight Club (1999) - Drama, Thriller
@@ -6710,9 +6712,9 @@ EMPTY gen-streaming-services-discovery-reality-series
 - kept (not its first genre): The Dark Knight Rises (2012) - Action, Crime, Thriller
 - kept (not its first genre): Batman Begins (2005) - Drama, Crime, Action
 - kept (not its first genre): John Wick: Chapter 4 (2023) - Action, Thriller, Crime
+- kept (not its first genre): Your Mother Your Mother Your Mother (2026) - Drama, Crime, Thriller
 - kept (not its first genre): Kill Bill: Vol. 1 (2003) - Action, Crime
 - kept (not its first genre): The Departed (2006) - Drama, Thriller, Crime
-- kept (not its first genre): Knives Out (2019) - Comedy, Crime, Mystery
 - left out: Inception (2010) [movie:27205] - Action, Sci-Fi, Crime
 - left out: Shutter Island (2010) [movie:11324] - Drama, Thriller, Mystery
 - left out: The Green Mile (1999) [movie:497] - Fantasy, Drama, Crime
@@ -6745,8 +6747,8 @@ EMPTY gen-streaming-services-discovery-reality-series
 - kept (not its first genre): NCIS: Los Angeles (2009) - Action & Adventure, Drama, Crime, Mystery
 - kept (not its first genre): The Blacklist (2013) - Drama, Crime, Mystery
 - kept (not its first genre): Reacher (2022) - Action & Adventure, Crime
-- kept (not its first genre): CSI: Miami (2002) - Drama, Mystery, Crime
 - kept (not its first genre): 24 (2001) - Action & Adventure, Drama, Crime
+- kept (not its first genre): CSI: Miami (2002) - Drama, Mystery, Crime
 - kept (not its first genre): Castle (2009) - Drama, Crime
 - kept (not its first genre): The X-Files (1993) - Mystery, Sci-Fi & Fantasy, Crime
 - kept (not its first genre): Prison Break (2005) - Action & Adventure, Crime, Drama
@@ -7679,8 +7681,8 @@ EMPTY gen-streaming-services-discovery-reality-series
 - left out: Haunted Mansion (2023) [movie:616747] - Comedy, Drama, Fantasy
 - left out: Wicked: For Good (2025) [movie:967941] - Fantasy, Adventure, Romance
 - left out: Roofman (2025) [movie:1242419] - Crime, Comedy, Drama
-- left out: Rental Family (2025) [movie:1208348] - Comedy, Drama
 - left out: The Invite (2026) [movie:950028] - Comedy, Drama, Romance
+- left out: Rental Family (2025) [movie:1208348] - Comedy, Drama
 - left out: Voicemails for Isabelle (2026) [movie:614945] - Romance, Comedy, Drama
 - left out: BlackBerry (2023) [movie:1016084] - Comedy, Drama, History
 - left out: Eternity (2025) [movie:1259102] - Romance, Comedy, Drama
@@ -7691,8 +7693,8 @@ EMPTY gen-streaming-services-discovery-reality-series
 - left out: My Oxford Year (2025) [movie:1307078] - Romance, Comedy, Drama
 - left out: The Life List (2025) [movie:1254786] - Romance, Comedy, Drama
 - left out: Poison (2023) [movie:1172676] - Comedy, Drama, Thriller
+- left out: In a Violent Nature (2024) [movie:1214509] - Horror, Thriller
 - left out: Bridget Jones: Mad About the Boy (2025) [movie:1272149] - Romance, Comedy, Drama
-- left out: Our Little Secret (2024) [movie:1234811] - Romance, Comedy, Drama
 
 ## Drama · New Series (series) - 500 kept of 700 looked at
 - kept (not its first genre): The Altruists (2026) - Crime, Drama
@@ -7725,8 +7727,8 @@ EMPTY gen-streaming-services-discovery-reality-series
 - left out: Boots (2025) [tv:225647] - Comedy, Drama, War & Politics
 - left out: Obliterated (2023) [tv:94244] - Comedy, Action & Adventure, Drama
 - left out: Mrs. Davis (2023) [tv:197548] - Comedy, Drama, Sci-Fi & Fantasy
-- left out: The Curse (2023) [tv:114655] - Comedy, Drama
 - left out: Blade Runner 2099 (2026) [tv:171802] - Sci-Fi & Fantasy
+- left out: The Curse (2023) [tv:114655] - Comedy, Drama
 - left out: Swarm (2023) [tv:220116] - Crime, Comedy, Drama
 - left out: Based on a True Story (2023) [tv:197373] - Comedy, Drama
 - left out: Stick (2025) [tv:248830] - Comedy, Drama
@@ -7737,8 +7739,8 @@ EMPTY gen-streaming-services-discovery-reality-series
 - left out: How to Get to Heaven from Belfast (2026) [tv:233079] - Mystery, Comedy, Drama
 
 ## Drama · Popular Movies (movie) - 500 kept of 760 looked at
-- kept (not its first genre): Interstellar (2014) - Adventure, Drama, Sci-Fi
 - kept (not its first genre): Paper Tiger (2026) - Crime, Drama, Thriller
+- kept (not its first genre): Interstellar (2014) - Adventure, Drama, Sci-Fi
 - kept (not its first genre): Blade Runner 2049 (2017) - Sci-Fi, Drama
 - kept (not its first genre): Klara and the Sun (2026) - Sci-Fi, Drama
 - kept (not its first genre): The Wolf of Wall Street (2013) - Crime, Drama, Comedy
@@ -7784,16 +7786,16 @@ EMPTY gen-streaming-services-discovery-reality-series
 - kept (not its first genre): Law & Order (1990) - Crime, Drama
 - kept (not its first genre): The Mentalist (2008) - Crime, Drama, Mystery
 - kept (not its first genre): Criminal Minds (2005) - Crime, Drama, Mystery
-- kept (not its first genre): Tulsa King (2022) - Crime, Drama, Comedy
 - kept (not its first genre): CSI: Crime Scene Investigation (2000) - Crime, Drama, Mystery
+- kept (not its first genre): Tulsa King (2022) - Crime, Drama, Comedy
 - kept (not its first genre): The Rookie (2018) - Crime, Drama, Comedy
 - kept (not its first genre): Game of Thrones (2011) - Sci-Fi & Fantasy, Drama, Action & Adventure
 - kept (not its first genre): FROM (2022) - Mystery, Drama, Sci-Fi & Fantasy
 - kept (not its first genre): Bones (2005) - Crime, Drama
 - kept (not its first genre): Smallville (2001) - Sci-Fi & Fantasy, Action & Adventure, Drama
+- kept (not its first genre): The Sopranos (1999) - Crime, Drama
 - kept (not its first genre): Doctor Who (2005) - Action & Adventure, Drama, Sci-Fi & Fantasy
 - kept (not its first genre): Midsomer Murders (1997) - Crime, Drama, Mystery
-- kept (not its first genre): MobLand (2025) - Crime, Drama
 - left out: Sex Education (2019) [tv:81356] - Comedy, Drama
 - left out: Young Sheldon (2017) [tv:71728] - Comedy, Family, Drama
 - left out: Charmed (1998) [tv:1981] - Comedy, Drama, Mystery, Sci-Fi & Fantasy
@@ -8633,12 +8635,12 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Zootopia 2 (2025) - Adventure, Animation, Comedy, Mystery, Family
 - kept (not its first genre): Coyote vs. Acme (2026) - Comedy, Adventure, Family, Animation
 - kept (not its first genre): The Wild Robot (2024) - Family, Animation, Sci-Fi, Adventure
+- kept (not its first genre): Toy Story (1995) - Family, Comedy, Animation, Adventure
 - kept (not its first genre): The Polar Express (2004) - Adventure, Animation, Family, Fantasy
 - kept (not its first genre): Coco (2017) - Family, Animation, Music, Adventure
-- kept (not its first genre): Toy Story (1995) - Family, Comedy, Animation, Adventure
 - kept (not its first genre): The Super Mario Galaxy Movie (2026) - Family, Comedy, Adventure, Fantasy, Animation
-- kept (not its first genre): Swapped (2026) - Adventure, Animation, Family, Fantasy
 - kept (not its first genre): The Super Mario Bros. Movie (2023) - Family, Comedy, Adventure, Fantasy, Animation
+- kept (not its first genre): Swapped (2026) - Adventure, Animation, Family, Fantasy
 - kept (not its first genre): How to Train Your Dragon (2010) - Fantasy, Adventure, Animation, Family
 - kept (not its first genre): Big Hero 6 (2014) - Adventure, Family, Animation, Action, Comedy
 - kept (not its first genre): The Nightmare Before Christmas (1993) - Fantasy, Animation, Family
@@ -8807,8 +8809,8 @@ EMPTY gen-genres-western-international-hits-series
 ## Animation · Sci-Fi & Fantasy Movies (movie) - 452 kept of 563 looked at
 - kept (not its first genre): The Polar Express (2004) - Adventure, Animation, Family, Fantasy
 - kept (not its first genre): The Super Mario Galaxy Movie (2026) - Family, Comedy, Adventure, Fantasy, Animation
-- kept (not its first genre): Swapped (2026) - Adventure, Animation, Family, Fantasy
 - kept (not its first genre): The Super Mario Bros. Movie (2023) - Family, Comedy, Adventure, Fantasy, Animation
+- kept (not its first genre): Swapped (2026) - Adventure, Animation, Family, Fantasy
 - kept (not its first genre): Beauty and the Beast (1991) - Romance, Family, Animation, Fantasy
 - kept (not its first genre): Corpse Bride (2005) - Romance, Fantasy, Animation
 - kept (not its first genre): Brave (2012) - Adventure, Animation, Family, Fantasy
@@ -8846,7 +8848,7 @@ EMPTY gen-genres-western-international-hits-series
 - left out: Minions & Monsters (2026) [movie:1315772] - Adventure, Animation, Comedy, Family, Fantasy
 - left out: All Dogs Go to Heaven (1989) [movie:11497] - Drama, Animation, Family, Comedy, Fantasy
 
-## Animation · Sci-Fi & Fantasy Series (series) - 393 kept of 445 looked at
+## Animation · Sci-Fi & Fantasy Series (series) - 393 kept of 446 looked at
 - kept (not its first genre): Star Wars: The Clone Wars (2008) - Action & Adventure, Sci-Fi & Fantasy, Animation
 - kept (not its first genre): Star vs. the Forces of Evil (2015) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy, Family
 - kept (not its first genre): Teenage Mutant Ninja Turtles (2012) - Kids, Animation, Action & Adventure, Sci-Fi & Fantasy, Comedy
@@ -8858,10 +8860,11 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Transformers: Animated (2007) - Action & Adventure, Animation, Family, Sci-Fi & Fantasy, Kids
 - kept (not its first genre): Solar Opposites (2020) - Comedy, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): Dragons: Race to the Edge (2015) - Family, Animation, Action & Adventure, Sci-Fi & Fantasy
-- kept (not its first genre): Harley Quinn (2019) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy
 - kept (not its first genre): Marvel's Avengers (2013) - Action & Adventure, Animation, Sci-Fi & Fantasy
+- kept (not its first genre): Harley Quinn (2019) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy
 - kept (not its first genre): X-Men (1992) - Kids, Sci-Fi & Fantasy, Animation, Action & Adventure
 - kept (not its first genre): Kid vs. Kat (2008) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy, Family, Kids
+- left out: Gravity Falls (2012) [tv:40075] - Animation, Action & Adventure, Comedy, Mystery, Family
 - left out: The Boss Baby: Back in Business (2018) [tv:77606] - Animation, Action & Adventure, Comedy, Kids, Sci-Fi & Fantasy
 - left out: Primal (2019) [tv:89456] - Action & Adventure, Animation
 - left out: Trollhunters: Tales of Arcadia (2016) [tv:68267] - Family, Animation, Action & Adventure, Comedy, Sci-Fi & Fantasy
@@ -8886,7 +8889,6 @@ EMPTY gen-genres-western-international-hits-series
 - left out: LEGO: Jurassic World - Legend of Isla Nublar (2019) [tv:93895] - Animation, Action & Adventure, Family, Kids, Sci-Fi & Fantasy, Comedy
 - left out: OK K.O.! Let's Be Heroes (2017) [tv:72468] - Animation, Comedy, Action & Adventure, Family, Kids, Sci-Fi & Fantasy
 - left out: Biker Mice from Mars (1993) [tv:3320] - Kids, Animation, Action & Adventure, Comedy, Sci-Fi & Fantasy
-- left out: T.U.F.F. Puppy (2010) [tv:18828] - Animation, Kids, Comedy, Action & Adventure, Sci-Fi & Fantasy
 
 ## Animation · Comedy Movies (movie) - 500 kept of 680 looked at
 - kept (not its first genre): Zootopia 2 (2025) - Adventure, Animation, Comedy, Mystery, Family
@@ -9001,9 +9003,9 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Big Hero 6 The Series (2017) - Action & Adventure, Animation, Comedy, Family, Sci-Fi & Fantasy
 - kept (not its first genre): The Avengers: Earth's Mightiest Heroes (2010) - Action & Adventure, Animation, Sci-Fi & Fantasy, Family
 - kept (not its first genre): Blue's Clues (1996) - Kids, Comedy, Animation, Family
+- kept (not its first genre): Buzz Lightyear of Star Command (2000) - Kids, Animation, Sci-Fi & Fantasy, Family, Comedy, Action & Adventure
 - kept (not its first genre): Darkwing Duck (1991) - Action & Adventure, Animation, Comedy, Family, Sci-Fi & Fantasy
 - kept (not its first genre): Green Eggs and Ham (2019) - Kids, Family, Animation, Comedy, Action & Adventure
-- kept (not its first genre): Buzz Lightyear of Star Command (2000) - Kids, Animation, Sci-Fi & Fantasy, Family, Comedy, Action & Adventure
 - kept (not its first genre): Numberblocks (2017) - Kids, Animation, Family
 - left out: Gravity Falls (2012) [tv:40075] - Animation, Action & Adventure, Comedy, Mystery, Family
 - left out: The Owl House (2020) [tv:92685] - Animation, Action & Adventure, Comedy, Sci-Fi & Fantasy, Family
@@ -9054,8 +9056,8 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Teenage Mutant Ninja Turtles (1987) - Action & Adventure, Animation, Comedy, Kids
 - kept (not its first genre): Teenage Mutant Ninja Turtles (2003) - Action & Adventure, Animation, Kids
 - kept (not its first genre): Ben 10 (2016) - Kids, Animation, Comedy, Action & Adventure, Sci-Fi & Fantasy
-- kept (not its first genre): Harley Quinn (2019) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy
 - kept (not its first genre): Marvel's Avengers (2013) - Action & Adventure, Animation, Sci-Fi & Fantasy
+- kept (not its first genre): Harley Quinn (2019) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy
 - kept (not its first genre): X-Men (1992) - Kids, Sci-Fi & Fantasy, Animation, Action & Adventure
 - kept (not its first genre): Batwheels (2022) - Kids, Animation, Comedy
 - kept (not its first genre): Big Hero 6 The Series (2017) - Action & Adventure, Animation, Comedy, Family, Sci-Fi & Fantasy
@@ -9150,22 +9152,22 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Castle in the Sky (1986) - Adventure, Fantasy, Animation, Action, Family
 - kept (not its first genre): Arrietty (2010) - Fantasy, Animation, Family
 - kept (not its first genre): The Cat Returns (2002) - Adventure, Fantasy, Animation, Drama, Family
+- kept (not its first genre): The Boy and the Beast (2015) - Action, Adventure, Animation, Drama, Family, Fantasy
 - kept (not its first genre): The Girl Who Leapt Through Time (2006) - Fantasy, Animation, Drama, Sci-Fi
 - kept (not its first genre): The Last: Naruto the Movie (2014) - Action, Romance, Animation
 - kept (not its first genre): Dragon Ball Z: Resurrection 'F' (2015) - Action, Animation, Sci-Fi
 - kept (not its first genre): X (1996) - Action, Animation, Fantasy, Horror
 - kept (not its first genre): Naruto Shippuden the Movie: Blood Prison (2011) - Thriller, Animation, Action, Comedy, Horror, Mystery
 - kept (not its first genre): Naruto the Movie: Ninja Clash in the Land of Snow (2004) - Comedy, Action, Animation, Adventure
-- kept (not its first genre): Little Nemo: Adventures in Slumberland (1989) - Adventure, Animation, Family, Fantasy
 
 ## Anime · Popular Series (series) - 500 kept of 640 looked at
 - kept (not its first genre): Doraemon (2005) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy, Kids, Family
 - kept (not its first genre): Bleach (2004) - Action & Adventure, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): Doraemon (1979) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy, Kids, Family
 - kept (not its first genre): Ranma ½ (1989) - Comedy, Action & Adventure, Animation, Sci-Fi & Fantasy
+- kept (not its first genre): One Piece (1999) - Action & Adventure, Comedy, Animation
 - kept (not its first genre): Kingdom (2012) - Action & Adventure, Animation, Drama
 - kept (not its first genre): Mushoku Tensei: Jobless Reincarnation (2021) - Action & Adventure, Animation, Sci-Fi & Fantasy
-- kept (not its first genre): One Piece (1999) - Action & Adventure, Comedy, Animation
 - kept (not its first genre): Sailor Moon (1992) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy, Kids
 - kept (not its first genre): Beyblade Burst (2016) - Action & Adventure, Animation, Comedy, Kids, Sci-Fi & Fantasy, Family
 - kept (not its first genre): Saint Seiya Omega (2012) - Sci-Fi & Fantasy, Animation, Action & Adventure
@@ -9232,9 +9234,9 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Boruto: Naruto the Movie (2015) - Adventure, Action, Animation, Comedy, Fantasy
 - kept (not its first genre): Ninja Scroll (1993) - Fantasy, Animation, Action, Horror
 - kept (not its first genre): Pokémon Ranger and the Temple of the Sea (2006) - Family, Animation, Action, Adventure, Fantasy, Sci-Fi
+- kept (not its first genre): Yu-Gi-Oh!: The Dark Side of Dimensions (2016) - Adventure, Animation, Action, Fantasy
 - kept (not its first genre): Pokémon 3: The Movie (2000) - Adventure, Fantasy, Animation, Action, Family
 - kept (not its first genre): Pokémon: Jirachi Wish Maker (2003) - Family, Action, Animation, Adventure, Fantasy, Sci-Fi
-- kept (not its first genre): Yu-Gi-Oh!: The Dark Side of Dimensions (2016) - Adventure, Animation, Action, Fantasy
 - kept (not its first genre): Metal Skin Panic MADOX-01 (1987) - Sci-Fi, Action, Comedy, Animation
 - left out: Neon Genesis Evangelion: The End of Evangelion (1997) [movie:18491] - Animation, Sci-Fi, Drama, Fantasy, Action
 - left out: Pokémon: The First Movie (1998) [movie:10228] - Animation, Family, Adventure, Fantasy, Action
@@ -9351,6 +9353,7 @@ EMPTY gen-genres-western-international-hits-series
 - left out: Glitter Force Doki Doki (2013) [tv:75086] - Animation, Action & Adventure, Comedy, Family, Kids, Sci-Fi & Fantasy
 - left out: Gun x Sword (2005) [tv:31706] - Animation, Western, Drama, Action & Adventure, Sci-Fi & Fantasy
 - left out: Shugo Chara! (2007) [tv:14451] - Animation, Comedy, Kids, Drama, Action & Adventure, Sci-Fi & Fantasy
+- left out: Transformers: Cybertron (2005) [tv:10085] - Animation, Action & Adventure, Kids
 
 ## Anime · Isekai Series (series) - 145 kept of 145 looked at
 - kept (not its first genre): Mushoku Tensei: Jobless Reincarnation (2021) - Action & Adventure, Animation, Sci-Fi & Fantasy
@@ -10177,8 +10180,8 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Zack Snyder's Justice League (2021) - Action, Adventure, Fantasy
 - kept (not its first genre): Alice in Wonderland (2010) - Family, Fantasy, Adventure
 - kept (not its first genre): Wonder Woman (2017) - Action, Adventure, Fantasy
-- kept (not its first genre): Aquaman and the Lost Kingdom (2023) - Action, Adventure, Fantasy
 - kept (not its first genre): The Northman (2022) - Action, Adventure, Fantasy
+- kept (not its first genre): Aquaman and the Lost Kingdom (2023) - Action, Adventure, Fantasy
 - kept (not its first genre): Maleficent: Mistress of Evil (2019) - Family, Fantasy, Adventure
 - left out: Charlie and the Chocolate Factory (2005) [movie:118] - Adventure, Comedy, Family, Fantasy
 - left out: The Secret Life of Walter Mitty (2013) [movie:116745] - Adventure, Comedy, Drama, Fantasy
@@ -10212,9 +10215,9 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Guardians of the Galaxy (2014) - Action, Sci-Fi, Adventure
 - kept (not its first genre): Aliens (1986) - Action, Thriller, Sci-Fi
 - kept (not its first genre): The Empire Strikes Back (1980) - Adventure, Action, Sci-Fi
+- kept (not its first genre): Star Wars: The Rise of Skywalker (2019) - Adventure, Action, Sci-Fi
 - kept (not its first genre): Fantastic Four (2005) - Action, Fantasy, Sci-Fi
 - kept (not its first genre): Alien: Covenant (2017) - Horror, Sci-Fi
-- kept (not its first genre): Star Wars: The Rise of Skywalker (2019) - Adventure, Action, Sci-Fi
 - left out: Sharknado 3: Oh Hell No! (2015) [movie:331446] - Action, Comedy, Horror, Sci-Fi, TV Movie
 
 ## Epic & Sweeping · Top Rated Epic Masterpieces (movie) - 330 kept of 346 looked at
@@ -10726,8 +10729,8 @@ EMPTY gen-genres-western-international-hits-series
 - left out: The New World (2005) [movie:11400] - Drama, History, Romance
 
 ## Tearjerkers · Family & Loss Stories (movie) - 163 kept of 262 looked at
-- kept (not its first genre): Cinderella (2015) - Romance, Fantasy, Family, Drama
 - kept (not its first genre): The Santa Clause (1994) - Fantasy, Drama, Comedy, Family
+- kept (not its first genre): Cinderella (2015) - Romance, Fantasy, Family, Drama
 - kept (not its first genre): Bridge to Terabithia (2007) - Adventure, Drama, Family
 - kept (not its first genre): Miracle on 34th Street (1994) - Fantasy, Drama, Family
 - kept (not its first genre): The Karate Kid (2010) - Action, Adventure, Drama, Family
@@ -11410,15 +11413,15 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Beans (2000) - Comedy, Crime
 - kept (not its first genre): Dab6e: The Return (2015) - Horror, Thriller, Fantasy
 
-## Türkiye · Turkish Action, Crime & Thrillers · Series (series) - 125 kept of 125 looked at
+## Türkiye · Turkish Action, Crime & Thrillers · Series (series) - 124 kept of 124 looked at
 - kept (not its first genre): Far Away (2024) - Drama, Family, Action & Adventure
 - kept (not its first genre): Magnificent Century (2011) - Drama, Action & Adventure
 - kept (not its first genre): Kuruluş Osman (2019) - War & Politics, Action & Adventure, Drama
 - kept (not its first genre): Eşref Rüya (2025) - Drama, Action & Adventure, Crime
 - kept (not its first genre): Valley of the Wolves: Ambush (2007) - Drama, War & Politics, Action & Adventure, Crime
 - kept (not its first genre): The Shadow Team (2021) - War & Politics, Drama, Action & Adventure
-- kept (not its first genre): Family Secrets (2021) - Family, Drama, Crime
 - kept (not its first genre): Underground (2026) - Drama, Action & Adventure
+- kept (not its first genre): Family Secrets (2021) - Family, Drama, Crime
 - kept (not its first genre): Behzat Ç.: An Ankara Policeman (2010) - Drama, War & Politics, Action & Adventure, Crime
 - kept (not its first genre): Karadayi (2012) - Family, Action & Adventure, Drama, Crime
 - kept (not its first genre): Söz (2017) - War & Politics, Drama, Action & Adventure
@@ -11445,6 +11448,7 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Motherland Hotel (1987) - Crime, Drama, Thriller
 
 ## Türkiye · Turkish Drama, Romance & Comedy Hits · Series (series) - 300 kept of 380 looked at
+- kept (not its first genre): Eshref Tek (2026) - Action & Adventure, Crime
 - kept (not its first genre): Back Streets (2006) - Action & Adventure, Crime, Drama, Family, Mystery, Comedy
 - kept (not its first genre): Seksenler (2012) - Family, Comedy, Drama
 - kept (not its first genre): Kuruluş Osman (2019) - War & Politics, Action & Adventure, Drama
@@ -11459,7 +11463,6 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Bandits Cannot Rule The World (2015) - Crime, Action & Adventure, Drama
 - kept (not its first genre): Mehmed: Sultan of Conquests (2024) - War & Politics, Drama
 - kept (not its first genre): Payitaht: Abdulhamid (2017) - Action & Adventure, Drama, War & Politics
-- kept (not its first genre): Don't Let Go of My Hand (2018) - Family, Drama
 
 ## Discover Family · Popular Family Movies (movie) - 500 kept of 660 looked at
 - kept (not its first genre): Home Alone (1990) - Comedy, Family
@@ -11473,10 +11476,10 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): The Wizard of Oz (1939) - Adventure, Fantasy, Family
 - kept (not its first genre): Sonic the Hedgehog (2020) - Action, Sci-Fi, Comedy, Family
 - kept (not its first genre): E.T. the Extra-Terrestrial (1982) - Adventure, Sci-Fi, Family
-- kept (not its first genre): The Muppet Christmas Carol (1992) - Music, Comedy, Family, Fantasy, Drama
-- kept (not its first genre): Cinderella (2015) - Romance, Fantasy, Family, Drama
 - kept (not its first genre): Home Alone 3 (1997) - Comedy, Family
-- kept (not its first genre): Sonic the Hedgehog 2 (2022) - Action, Adventure, Family, Comedy
+- kept (not its first genre): The Muppet Christmas Carol (1992) - Music, Comedy, Family, Fantasy, Drama
+- kept (not its first genre): The Santa Clause (1994) - Fantasy, Drama, Comedy, Family
+- kept (not its first genre): Cinderella (2015) - Romance, Fantasy, Family, Drama
 - left out: The Pink Panther (2006) [movie:12096] - Comedy, Mystery, Crime, Adventure, Family
 - left out: The Haunted Mansion (2003) [movie:10756] - Thriller, Fantasy, Comedy, Family, Mystery
 - left out: The Sheep Detectives (2026) [movie:1301421] - Comedy, Crime, Mystery
@@ -11566,8 +11569,8 @@ EMPTY gen-genres-western-international-hits-series
 - left out: Annabelle Hooper and the Ghosts of Nantucket (2016) [movie:410284] - TV Movie, Mystery, Family
 - left out: Twinkle All the Way (2019) [movie:627470] - TV Movie, Romance, Family
 - left out: Sleigh Bells Ring (2016) [movie:421626] - TV Movie, Romance, Family
-- left out: One Crazy Cruise (2015) [movie:345363] - Comedy, Adventure, Mystery, Family, TV Movie
 - left out: Project Christmas Wish (2020) [movie:746480] - TV Movie, Romance, Family
+- left out: One Crazy Cruise (2015) [movie:345363] - Comedy, Adventure, Mystery, Family, TV Movie
 - left out: The 27-Hour Day (2021) [movie:847353] - TV Movie, Comedy, Romance, Family
 - left out: Summer of Dreams (2016) [movie:411082] - TV Movie, Drama, Family
 - left out: A Heidelberg Holiday (2023) [movie:1074788] - TV Movie, Romance, Family, Drama
@@ -11918,8 +11921,8 @@ EMPTY gen-genres-western-international-hits-series
 - left out: The Haunted Mansion (2003) [movie:10756] - Thriller, Fantasy, Comedy, Family, Mystery
 - left out: A Wrinkle in Time (2018) [movie:407451] - Adventure, Sci-Fi, Family, Fantasy
 - left out: Clifford the Big Red Dog (2021) [movie:585245] - Family, Adventure, Comedy, Fantasy
-- left out: Cats & Dogs (2001) [movie:10992] - Family, Comedy, Action, Adventure, Fantasy
 - left out: Wizards of Waverly Place: The Movie (2009) [movie:26736] - Family, TV Movie, Comedy, Fantasy
+- left out: Cats & Dogs (2001) [movie:10992] - Family, Comedy, Action, Adventure, Fantasy
 - left out: Dr. Dolittle 2 (2001) [movie:10808] - Comedy, Family, Romance, Fantasy
 - left out: Goosebumps 2: Haunted Halloween (2018) [movie:442062] - Comedy, Fantasy, Horror, Family
 - left out: Descendants 3 (2019) [movie:506574] - Family, TV Movie, Adventure, Fantasy
@@ -12055,8 +12058,8 @@ EMPTY gen-genres-western-international-hits-series
 - left out: Annabelle Hooper and the Ghosts of Nantucket (2016) [movie:410284] - TV Movie, Mystery, Family
 - left out: Twinkle All the Way (2019) [movie:627470] - TV Movie, Romance, Family
 - left out: Sleigh Bells Ring (2016) [movie:421626] - TV Movie, Romance, Family
-- left out: One Crazy Cruise (2015) [movie:345363] - Comedy, Adventure, Mystery, Family, TV Movie
 - left out: Project Christmas Wish (2020) [movie:746480] - TV Movie, Romance, Family
+- left out: One Crazy Cruise (2015) [movie:345363] - Comedy, Adventure, Mystery, Family, TV Movie
 - left out: The 27-Hour Day (2021) [movie:847353] - TV Movie, Comedy, Romance, Family
 - left out: Summer of Dreams (2016) [movie:411082] - TV Movie, Drama, Family
 - left out: A Heidelberg Holiday (2023) [movie:1074788] - TV Movie, Romance, Family, Drama
@@ -12064,8 +12067,8 @@ EMPTY gen-genres-western-international-hits-series
 ## Disney & Pixar Magic · Disney Live-Action Favorites (movie) - 88 kept of 90 looked at
 - kept (not its first genre): The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005) - Adventure, Family, Fantasy
 - kept (not its first genre): The Muppet Christmas Carol (1992) - Music, Comedy, Family, Fantasy, Drama
-- kept (not its first genre): Cinderella (2015) - Romance, Fantasy, Family, Drama
 - kept (not its first genre): The Santa Clause (1994) - Fantasy, Drama, Comedy, Family
+- kept (not its first genre): Cinderella (2015) - Romance, Fantasy, Family, Drama
 - kept (not its first genre): Maleficent (2014) - Fantasy, Adventure, Action, Family, Romance
 - kept (not its first genre): Aladdin (2019) - Adventure, Fantasy, Romance, Family
 - kept (not its first genre): The Parent Trap (1998) - Comedy, Family, Romance
@@ -12105,8 +12108,8 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Isle of Dogs (2018) - Adventure, Comedy, Animation
 - kept (not its first genre): Wallace & Gromit: The Curse of the Were-Rabbit (2005) - Adventure, Animation, Comedy, Family
 - kept (not its first genre): ParaNorman (2012) - Family, Animation, Adventure, Comedy
-- kept (not its first genre): Chicken Run: Dawn of the Nugget (2023) - Family, Animation, Adventure, Comedy
 - kept (not its first genre): Shaun the Sheep Movie (2015) - Family, Animation, Comedy, Adventure
+- kept (not its first genre): Chicken Run: Dawn of the Nugget (2023) - Family, Animation, Adventure, Comedy
 - kept (not its first genre): The Little Prince (2015) - Adventure, Animation, Fantasy, Family
 - kept (not its first genre): Missing Link (2019) - Family, Animation, Comedy, Adventure, Action
 - kept (not its first genre): James and the Giant Peach (1996) - Family, Animation, Adventure, Fantasy
@@ -12162,8 +12165,8 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Squidbillies (2005) - Comedy, Animation
 - kept (not its first genre): Kid vs. Kat (2008) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy, Family, Kids
 - kept (not its first genre): Foster's Home for Imaginary Friends (2004) - Kids, Animation, Family, Sci-Fi & Fantasy, Comedy
-- kept (not its first genre): The Emperor's New School (2006) - Comedy, Kids, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): Buzz Lightyear of Star Command (2000) - Kids, Animation, Sci-Fi & Fantasy, Family, Comedy, Action & Adventure
+- kept (not its first genre): The Emperor's New School (2006) - Comedy, Kids, Animation, Sci-Fi & Fantasy
 - kept (not its first genre): Static Shock (2000) - Action & Adventure, Animation, Sci-Fi & Fantasy, Kids
 
 ## Saturday Morning & Classic Cartoons · Superhero Animated Series (series) - 88 kept of 89 looked at
@@ -12172,8 +12175,8 @@ EMPTY gen-genres-western-international-hits-series
 - kept (not its first genre): Teenage Mutant Ninja Turtles (1987) - Action & Adventure, Animation, Comedy, Kids
 - kept (not its first genre): Teenage Mutant Ninja Turtles (2003) - Action & Adventure, Animation, Kids
 - kept (not its first genre): Ben 10 (2016) - Kids, Animation, Comedy, Action & Adventure, Sci-Fi & Fantasy
-- kept (not its first genre): Harley Quinn (2019) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy
 - kept (not its first genre): Marvel's Avengers (2013) - Action & Adventure, Animation, Sci-Fi & Fantasy
+- kept (not its first genre): Harley Quinn (2019) - Action & Adventure, Animation, Comedy, Sci-Fi & Fantasy
 - kept (not its first genre): X-Men (1992) - Kids, Sci-Fi & Fantasy, Animation, Action & Adventure
 - kept (not its first genre): Big Hero 6 The Series (2017) - Action & Adventure, Animation, Comedy, Family, Sci-Fi & Fantasy
 - kept (not its first genre): The Avengers: Earth's Mightiest Heroes (2010) - Action & Adventure, Animation, Sci-Fi & Fantasy, Family
@@ -12322,7 +12325,7 @@ EMPTY gen-genres-western-international-hits-series
 - Discover · Mystery & Thriller (movie) / Whodunit: 46
 - Discover · Mystery & Thriller (movie) / Neo-Noir: 257
 - Discover · Mystery & Thriller (movie) / Conspiracy: 96
-- Discover · Mystery & Thriller (movie) / Serial Killer: 278
+- Discover · Mystery & Thriller (movie) / Serial Killer: 277
 - Discover · Mystery & Thriller (movie) / Political: 29
 - Discover · Mystery & Thriller (movie) / Courtroom: 24
 - Discover · Mystery & Thriller (movie) / Spy: 101
@@ -12478,7 +12481,7 @@ EMPTY gen-genres-western-international-hits-series
 - Discover · Documentary (movie) / Hidden Gems: 262
 - Discover · Documentary (movie) / Nature: 34
 - Discover · Documentary (movie) / True Crime: 33
-- Discover · Documentary (movie) / Music: 200
+- Discover · Documentary (movie) / Music: 199
 - Discover · Documentary (movie) / Sports: 42
 - Discover · Documentary (movie) / History: 77
 - Discover · Documentary (movie) / Science: 3
@@ -12507,7 +12510,7 @@ EMPTY gen-genres-western-international-hits-series
 - Discover · Family (movie) / Animated: 300
 - Discover · Family (movie) / Fantasy & Adventure: 300
 - Discover · Family (movie) / Family Comedy: 300
-- Discover · Family (movie) / Holiday: 180
+- Discover · Family (movie) / Holiday: 181
 - Discover · Family (movie) / Musicals: 40
 - Discover · Family (movie) / Animals: 140
 - Discover · Family (movie) / Classics: 57
@@ -12526,7 +12529,7 @@ EMPTY gen-genres-western-international-hits-series
 - mdb-146622 (Venice Winners): 1308
 - mdb-146625 (Sundance Winners): 870
 - mdb-146627 (Golden Globe Winners): 924
-- mdb-32972 (Golden Globe Nominees): 1793
+- mdb-32972 (Golden Globe Nominees): 1813
 - mdb-32970 (BAFTA Nominees): 1683
 - mdb-13676 (Criterion Essentials): 378
 - mdb-13675 (Criterion Popular): 1505
