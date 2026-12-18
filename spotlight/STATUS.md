@@ -1,4 +1,4 @@
-# Spotlight status — 2026-12-17
+# Spotlight status — 2026-12-18
 
 Next rotation (all rotating cards): **2026-12-21**
 Next Cultural Pulse theme starts: **2026-12-26**
@@ -13,9 +13,9 @@ Next Cultural Pulse theme starts: **2026-12-26**
 | The Living Legend | Marilyn Monroe | 24 | 0 |  |
 | Retro Rewind | 80s Christmas Classics | 43 | 0 |  |
 | Yerli Yıldız | Tuba Büyüküstün | 12 | 11 |  |
-| The Cultural Pulse | Holiday Classics | 100 | 9 |  |
+| The Cultural Pulse | Holiday Classics | 100 | 10 |  |
 | Fresh Out of Theaters | daily | 50 | 24 |  |
-| Box Office Champions | daily | 38 | 100 |  |
+| Box Office Champions | daily | 37 | 100 |  |
 | Certified Fresh & Must-See | daily | 58 | 49 |  |
 
 ## Notes
