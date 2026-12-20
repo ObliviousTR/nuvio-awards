@@ -11,9 +11,9 @@
    "title": "Alien Trespass (2009)"
   },
   {
-   "key": "tv:46747",
+   "key": "tv:242933",
    "signals": "title",
-   "title": "Alien Dawn (2013)"
+   "title": "My Guardian Alien (2024)"
   }
  ],
  "batman": [
@@ -21,6 +21,20 @@
    "key": "movie:21466",
    "signals": "title",
    "title": "Mera Naam Joker (1970)"
+  }
+ ],
+ "bond": [
+  {
+   "key": "tv:283034",
+   "signals": "title",
+   "title": "Ceará contra 007 (1965)"
+  }
+ ],
+ "conjuring": [
+  {
+   "key": "movie:1712452",
+   "signals": "title",
+   "title": "Insidious Possession (2026)"
   }
  ],
  "godzillakong": [
@@ -38,11 +52,6 @@
    "key": "tv:17456",
    "signals": "title",
    "title": "Ang Utol Kong Hoodlum (2011)"
-  },
-  {
-   "key": "tv:234874",
-   "signals": "title",
-   "title": "From Hong Kong to Beijing (2023)"
   }
  ],
  "indiana": [
@@ -103,6 +112,13 @@
    "key": "tv:85521",
    "signals": "title",
    "title": "Transformers: Rescue Bots Academy (2018)"
+  }
+ ],
+ "xmen": [
+  {
+   "key": "tv:117657",
+   "signals": "title",
+   "title": "Astonishing X-Men (2009)"
   }
  ]
 }

@@ -1,4 +1,4 @@
-# Library report — 2026-12-13
+# Library report — 2026-12-20
 
 648 catalogs
 
@@ -11,7 +11,7 @@
 - **Classic Batman** (2): Batman, Batman
 - **Live-Action Series** (6): Batman, Gotham, Pennyworth: The Origin of Batman's Butler, Batwoman, Gotham Knights, The Penguin
 - **Batman: The Animated Series Films** (4): Batman: Mask of the Phantasm, Batman & Mr. Freeze: SubZero, Batman Beyond: Return of the Joker, Batman: Mystery of the Batwoman
-- **DC Animated Movies** (22): Batman: Gotham Knight, Batman: Under the Red Hood, Superman/Batman: Apocalypse, Batman: Year One, Batman: The Dark Knight Returns, Part 1, Batman: The Dark Knight Returns, Part 2, Son of Batman, Batman: Assault on Arkham, Batman vs. Robin, Batman: Bad Blood, Batman: The Killing Joke, Batman and Harley Quinn, Batman: Gotham by Gaslight, Batman Ninja, Batman: Hush, Batman: The Long Halloween, Part One, Batman: The Long Halloween, Part Two, Batman and Superman: Battle of the Super Sons, Batman: The Doom That Came to Gotham, Batman Ninja vs. Yakuza League, Aztec Batman: Clash of Empires, Batman: Knightfall Part 1: Knightfall
+- **DC Animated Movies** (23): Batman: Gotham Knight, Batman: Under the Red Hood, Superman/Batman: Apocalypse, Batman: Year One, Batman: The Dark Knight Returns, Part 1, Batman: The Dark Knight Returns, Part 2, Son of Batman, Batman: Assault on Arkham, Batman vs. Robin, Batman: Bad Blood, Batman: The Killing Joke, Batman and Harley Quinn, Batman: Gotham by Gaslight, Batman Ninja, Batman: Hush, Batman: The Long Halloween, Part One, Batman: The Long Halloween, Part Two, Batman and Superman: Battle of the Super Sons, Batman: The Doom That Came to Gotham, Batman Ninja vs. Yakuza League, Aztec Batman: Clash of Empires, Batman: Knightfall Part 1: Knightfall, Batman: Knightfall Part 2: Knightquest
 - **LEGO Batman** (2): LEGO DC Comics Super Heroes: Justice League - Gotham City Breakout, The Lego Batman Movie
 - **Animated Series** (11): The Adventures of Batman, The New Adventures of Batman, Batman: The Animated Series, The New Batman Adventures, Batman Beyond, Gotham Girls, The Batman, Batman: The Brave and the Bold, Beware the Batman, Harley Quinn, Batman: Caped Crusader
 
@@ -170,7 +170,7 @@
 - **Comedy Collections**: 32 rails — Ace Ventura (3), American Pie (4), Anchorman (2), Austin Powers (3), Big Momma's House (3), Bridget Jones (4), Clerks (3), Daddy's Home (2), Jump Street (2), Legally Blonde (3), Meet the Parents (3), National Lampoon's Vacation (4), Pitch Perfect (3), Rush Hour (3), Scary Movie (6), The Hangover (3), Wayne's World (2), Zoolander (2), Bring It On (7), Grown Ups (2), Horrible Bosses (2), Major League (3), Johnny English (3), The Pink Panther (Original) (9), The Pink Panther (Reboot) (2), Dumb and Dumber (3), The Naked Gun (4), Police Academy (7), Harold & Kumar (3), Bill & Ted (3), Look Who's Talking (3), Ted (2)
 - **Crime Collections**: 10 rails — Ocean's (3), Beverly Hills Cop (4), The Boondock Saints (2), Shaft (3), The Godfather (3), Dirty Harry (5), Sin City (2), Den of Thieves (2), Wall Street (2), Get Shorty (2)
 - **Drama Collections**: 9 rails — Creed (3), Magic Mike (3), Step Up (5), Fifty Shades (3), Rocky (6), Goal! (3), The Before (3), After (5), The Best Exotic Marigold Hotel (2)
-- **Family & Animation Collections**: 37 rails — Alvin and the Chipmunks (4), Cars (3), Despicable Me (4), Diary of a Wimpy Kid (4), Finding Nemo (2), Home Alone (4), Hotel Transylvania (4), How to Train Your Dragon (3), Ice Age (6), Kung Fu Panda (4), Madagascar (3), Monsters, Inc. (2), Paddington (3), Scooby-Doo (2), Shrek (4), Sing (2), The Addams Family (Animated) (2), The Boss Baby (2), The Incredibles (2), The Lego Movie (2), The Secret Life of Pets (2), Toy Story (5), Trolls Holiday (2), Wreck-It Ralph (2), Cloudy with a Chance of Meatballs (2), Inside Out (2), Minions (3), Spy Kids (4), The Lion King (3), Aladdin (3), Beauty and the Beast (3), The Little Mermaid (3), Mulan (2), The Land Before Time (14), Teenage Mutant Ninja Turtles (3), Open Season (4), The Mighty Ducks (3)
+- **Family & Animation Collections**: 37 rails — Alvin and the Chipmunks (4), Cars (3), Despicable Me (4), Diary of a Wimpy Kid (4), Finding Nemo (2), Home Alone (4), Hotel Transylvania (4), How to Train Your Dragon (3), Ice Age (6), Kung Fu Panda (4), Madagascar (3), Monsters, Inc. (2), Paddington (3), Scooby-Doo (2), Shrek (12), Sing (2), The Addams Family (Animated) (2), The Boss Baby (2), The Incredibles (2), The Lego Movie (2), The Secret Life of Pets (2), Toy Story (5), Trolls Holiday (2), Wreck-It Ralph (2), Cloudy with a Chance of Meatballs (2), Inside Out (2), Minions (3), Spy Kids (4), The Lion King (3), Aladdin (3), Beauty and the Beast (3), The Little Mermaid (3), Mulan (2), The Land Before Time (14), Teenage Mutant Ninja Turtles (3), Open Season (4), The Mighty Ducks (3)
 - **Fantasy Collections**: 14 rails — Ghostbusters (4), Jumanji (3), National Treasure (2), Night at the Museum (3), Percy Jackson (2), Pirates of the Caribbean (5), The Chronicles of Narnia (3), The Mummy (3), The Twilight (5), Clash of the Titans (2), Highlander (5), Mortal Kombat (2), Hellboy (2), Conan the Barbarian (2)
 - **Horror Collections**: 35 rails — A Nightmare on Elm Street (7), A Quiet Place (2), Blade (3), Child's Play (7), Evil Dead (3), Final Destination (6), Friday the 13th (11), Halloween (11), Hellraiser (10), It (2), Jaws (4), Paranormal Activity (7), Poltergeist (3), Resident Evil (6), Saw (10), Scream (7), The Exorcist (6), The Grudge (3), The Omen (5), The Purge (5), The Ring (3), Tremors (7), Underworld (5), V/H/S (9), 28 Days/Weeks/Years Later (4), Jeepers Creepers (3), Texas Chainsaw Massacre (7), Zombieland (2), Psycho (4), The Fly (3), Candyman (4), Sinister (2), Silent Hill (3), Phantasm (5), The Amityville (10)
 - **Mystery Collections**: 7 rails — Knives Out (3), Robert Langdon (3), Sherlock Holmes (2), Enola Holmes (3), Now You See Me (3), Hercule Poirot (Kenneth Branagh) (3), Murder Mystery (2)
@@ -198,10 +198,10 @@
 - Al Pacino: Essential Films 63; Top Rated 46; Latest 63; Series 3
 - Robert De Niro: Essential Films 100; Top Rated 84; Latest 100; Series 3
 - Denzel Washington: Essential Films 54; Top Rated 46; Latest 54
-- Anthony Hopkins: Essential Films 88; Top Rated 61; Latest 88; Series 2
+- Anthony Hopkins: Essential Films 89; Top Rated 61; Latest 89; Series 2
 - Jack Nicholson: Essential Films 55; Top Rated 35; Latest 55
 - Morgan Freeman: Essential Films 87; Top Rated 74; Latest 87; Series 2
-- Samuel L. Jackson: Essential Films 100; Top Rated 86; Latest 100; Series 5
+- Samuel L. Jackson: Essential Films 100; Top Rated 86; Latest 100; Series 6
 - Emma Stone: Essential Films 29; Top Rated 28; Latest 29; Series 3
 - Cate Blanchett: Essential Films 58; Top Rated 48; Latest 58; Series 3
 - Amy Adams: Essential Films 46; Top Rated 38; Latest 46; Series 3
@@ -232,11 +232,11 @@
 - Viola Davis: Essential Films 50; Top Rated 41; Latest 50; Series 4
 - Tom Hanks: Essential Films 58; Top Rated 50; Latest 58; Series 2
 - Harrison Ford: Essential Films 54; Top Rated 46; Latest 54; Series 2
-- Scarlett Johansson: Essential Films 54; Top Rated 47; Latest 54
+- Scarlett Johansson: Essential Films 55; Top Rated 47; Latest 55
 - Kate Winslet: Essential Films 41; Top Rated 36; Latest 41; Series 3
 - Nicole Kidman: Essential Films 67; Top Rated 61; Latest 67; Series 10
 - Charlize Theron: Essential Films 51; Top Rated 48; Latest 51
-- Hugh Jackman: Essential Films 41; Top Rated 36; Latest 41; Series 2
+- Hugh Jackman: Essential Films 40; Top Rated 35; Latest 40; Series 2
 - Matt Damon: Essential Films 68; Top Rated 67; Latest 68
 - Robert Downey Jr.: Essential Films 64; Top Rated 44; Latest 64; Series 3
 - Timothée Chalamet: Essential Films 23; Top Rated 21; Latest 23; Series 2
@@ -248,7 +248,7 @@
 - Stanley Kubrick: Best Of 16; Recent 16
 - Christopher Nolan: Best Of 14; Recent 17
 - Martin Scorsese: Best Of 33; Recent 54; Series 3
-- Quentin Tarantino: Best Of 14; Recent 14; Series 3
+- Quentin Tarantino: Best Of 14; Recent 15; Series 3
 - Denis Villeneuve: Best Of 12; Recent 16
 - David Fincher: Best Of 12; Recent 19; Series 3
 - Steven Spielberg: Best Of 35; Recent 42; Series 10
@@ -270,7 +270,7 @@
 - Jordan Peele: Filmography 3; Series 4
 - Robert Eggers: Filmography 7
 - Ari Aster: Filmography 7
-- David Lynch: Best Of 16; Recent 47; Series 5
+- David Lynch: Best Of 16; Recent 47; Series 4
 - Sergio Leone: Filmography 8
 - Edgar Wright: Best Of 8; Recent 13; Series 7
 - Guy Ritchie: Best Of 18; Recent 20; Series 4
@@ -279,7 +279,7 @@
 - Sofia Coppola: Best Of 9; Recent 13
 - Peter Jackson: Best Of 15; Recent 19
 - George Miller: Best Of 10; Recent 14; Series 2
-- Tim Burton: Best Of 19; Recent 29; Series 3
+- Tim Burton: Best Of 19; Recent 28; Series 3
 - Michael Mann: Best Of 12; Recent 16; Series 6
 - Clint Eastwood: Best Of 40; Recent 43
 - Darren Aronofsky: Best Of 9; Recent 13
@@ -288,14 +288,16 @@
 ## Candidates (one signal — approve or reject)
 - Batman & Gotham → Mera Naam Joker (1970) `movie:21466` [title]
 - Spider-Verse → Wild Arms: Twilight Venom (1999) `tv:39026` [title]
+- X-Men & Mutants → Astonishing X-Men (2009) `tv:117657` [title]
 - Star Wars → LEGO Star Wars: The Yoda Chronicles (2013) `tv:61513` [title]
 - Godzilla & Kong → A Countess from Hong Kong (1967) `movie:2984` [title]
 - Godzilla & Kong → The Man from Hong Kong (1975) `movie:21990` [title]
 - Godzilla & Kong → Ang Utol Kong Hoodlum (2011) `tv:17456` [title]
-- Godzilla & Kong → From Hong Kong to Beijing (2023) `tv:234874` [title]
 - Alien & Predator → Ben 10: Alien Swarm (2009) `movie:25642` [title]
 - Alien & Predator → Alien Trespass (2009) `movie:16634` [title]
-- Alien & Predator → Alien Dawn (2013) `tv:46747` [title]
+- Alien & Predator → My Guardian Alien (2024) `tv:242933` [title]
+- 007 James Bond → Ceará contra 007 (1965) `tv:283034` [title]
+- The Conjuring & Insidious → Insidious Possession (2026) `movie:1712452` [title]
 - Jurassic Park → Jurassic Hunt (2021) `movie:848278` [title]
 - Jurassic Park → Jurassic Galaxy (2018) `movie:540247` [title]
 - Jurassic Park → Jurassic Shark (2012) `movie:120846` [title]
@@ -306,4 +308,3 @@
 - Indiana Jones → The Adventures of Young Indiana Jones: My First Adventure (2000) `movie:222037` [title]
 
 ## Log
-- Batman & Gotham: added Batman: Knightfall Part 2: Knightquest (2026) [co+title]
