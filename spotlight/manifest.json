@@ -1,6 +1,6 @@
 {
   "id": "community.oblivioustr.nuvio-spotlight",
-  "version": "1.24.20261220",
+  "version": "1.25.20261221",
   "name": "Nuvio Spotlight",
   "description": "Rotating spotlights (actor, director, studio, saga, season, Oscar talent, legends, eras, Turkish stars) and daily charts, rebuilt from TMDB.",
   "resources": [
@@ -17,7 +17,7 @@
     {
       "type": "movie",
       "id": "spotlight-headliner-movies",
-      "name": "The Headliner: Robert Downey Jr.",
+      "name": "The Headliner: Chris Evans",
       "extra": [
         {
           "name": "search",
@@ -32,7 +32,7 @@
     {
       "type": "series",
       "id": "spotlight-headliner-series",
-      "name": "The Headliner: Robert Downey Jr. · Series",
+      "name": "The Headliner: Chris Evans · Series",
       "extra": [
         {
           "name": "search",
@@ -47,7 +47,7 @@
     {
       "type": "movie",
       "id": "spotlight-visionary-movies",
-      "name": "The Visionary: Chris Columbus",
+      "name": "The Visionary: Greta Gerwig",
       "extra": [
         {
           "name": "search",
@@ -62,7 +62,7 @@
     {
       "type": "series",
       "id": "spotlight-visionary-series",
-      "name": "The Visionary: Chris Columbus · Series",
+      "name": "The Visionary: Greta Gerwig · Series",
       "extra": [
         {
           "name": "search",
@@ -77,7 +77,7 @@
     {
       "type": "movie",
       "id": "spotlight-powerhouse-movies",
-      "name": "The Powerhouse: Lionsgate",
+      "name": "The Powerhouse: Warner Bros. Pictures",
       "extra": [
         {
           "name": "search",
@@ -92,7 +92,7 @@
     {
       "type": "series",
       "id": "spotlight-powerhouse-series",
-      "name": "The Powerhouse: Lionsgate · Series",
+      "name": "The Powerhouse: Warner Bros. Pictures · Series",
       "extra": [
         {
           "name": "search",
@@ -107,7 +107,7 @@
     {
       "type": "movie",
       "id": "spotlight-saga-movies",
-      "name": "The Saga: The Avengers Saga",
+      "name": "The Saga: Jumanji Saga",
       "extra": [
         {
           "name": "search",
@@ -122,7 +122,7 @@
     {
       "type": "series",
       "id": "spotlight-saga-series",
-      "name": "The Saga: The Avengers Saga · Series",
+      "name": "The Saga: Jumanji Saga · Series",
       "extra": [
         {
           "name": "search",
@@ -137,7 +137,7 @@
     {
       "type": "movie",
       "id": "spotlight-prestige-movies",
-      "name": "The Prestige Darling: Sean Penn",
+      "name": "The Prestige Darling: Denzel Washington",
       "extra": [
         {
           "name": "search",
@@ -152,7 +152,7 @@
     {
       "type": "series",
       "id": "spotlight-prestige-series",
-      "name": "The Prestige Darling: Sean Penn · Series",
+      "name": "The Prestige Darling: Denzel Washington · Series",
       "extra": [
         {
           "name": "search",
@@ -167,7 +167,7 @@
     {
       "type": "movie",
       "id": "spotlight-legend-movies",
-      "name": "The Living Legend: Marilyn Monroe",
+      "name": "The Living Legend: James Stewart",
       "extra": [
         {
           "name": "search",
@@ -182,7 +182,7 @@
     {
       "type": "series",
       "id": "spotlight-legend-series",
-      "name": "The Living Legend: Marilyn Monroe · Series",
+      "name": "The Living Legend: James Stewart · Series",
       "extra": [
         {
           "name": "search",
@@ -197,7 +197,7 @@
     {
       "type": "movie",
       "id": "spotlight-retro-movies",
-      "name": "Retro Rewind: 80s Christmas Classics",
+      "name": "Retro Rewind: Golden Age Musicals",
       "extra": [
         {
           "name": "search",
@@ -212,7 +212,7 @@
     {
       "type": "series",
       "id": "spotlight-retro-series",
-      "name": "Retro Rewind: 80s Christmas Classics · Series",
+      "name": "Retro Rewind: Golden Age Musicals · Series",
       "extra": [
         {
           "name": "search",
@@ -227,7 +227,7 @@
     {
       "type": "movie",
       "id": "spotlight-yerli-movies",
-      "name": "Yerli Yıldız: Tuba Büyüküstün · Filmler",
+      "name": "Yerli Yıldız: Engin Akyürek · Filmler",
       "extra": [
         {
           "name": "search",
@@ -242,7 +242,7 @@
     {
       "type": "series",
       "id": "spotlight-yerli-series",
-      "name": "Yerli Yıldız: Tuba Büyüküstün · Diziler",
+      "name": "Yerli Yıldız: Engin Akyürek · Diziler",
       "extra": [
         {
           "name": "search",
