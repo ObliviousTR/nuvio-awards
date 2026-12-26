@@ -7,7 +7,7 @@
     "legend": "James Stewart | hover left-2 | hero tv-2",
     "powerhouse": "Warner Bros. Pictures | hover left-2 | hero tv-2",
     "prestige": "Denzel Washington | hover left-2 | hero tv-2",
-    "pulse": "Holiday Classics | hover left-2 | hero tv-2",
+    "pulse": "2026 in Review | hover left-2 | hero tv-2",
     "retro": "Golden Age Musicals | hover left-2 | hero tv-2",
     "saga": "Jumanji | hover left-2 | hero tv-2",
     "simkl": "poster-wall-1",
@@ -22,7 +22,7 @@
     "legend": "/5bN06p5OwRUEqcfrtNs5egV16yb.jpg",
     "powerhouse": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
     "prestige": "/9vAoubhoZE8aSkUZoSfxs3UWZhO.jpg",
-    "pulse": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+    "pulse": "/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
     "retro": "/ioQYjcRnU54ir5ltgyS7k53zw5x.jpg",
     "saga": "/lk1rUYIZZ8yBIfkPhr0Llwdda28.jpg",
     "visionary": "/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
@@ -50,8 +50,8 @@
       "subject": "Denzel Washington"
     },
     "pulse": {
-      "since": "12-01",
-      "subject": "Holiday Classics"
+      "since": "12-26",
+      "subject": "2026 in Review"
     },
     "retro": {
       "period": 25,
@@ -187,5 +187,5 @@
     }
   },
   "pin": {},
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }

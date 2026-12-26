@@ -1,6 +1,6 @@
 {
   "id": "community.oblivioustr.nuvio-spotlight",
-  "version": "1.25.20261225",
+  "version": "1.25.20261226",
   "name": "Nuvio Spotlight",
   "description": "Rotating spotlights (actor, director, studio, saga, season, Oscar talent, legends, eras, Turkish stars) and daily charts, rebuilt from TMDB.",
   "resources": [
@@ -257,7 +257,7 @@
     {
       "type": "movie",
       "id": "spotlight-pulse-movies",
-      "name": "Holiday Classics · Movies",
+      "name": "2026 in Review · Movies",
       "extra": [
         {
           "name": "search",
@@ -272,7 +272,7 @@
     {
       "type": "series",
       "id": "spotlight-pulse-series",
-      "name": "Holiday Classics · Series",
+      "name": "2026 in Review · Series",
       "extra": [
         {
           "name": "search",

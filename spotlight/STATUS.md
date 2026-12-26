@@ -1,7 +1,7 @@
-# Spotlight status — 2026-12-25
+# Spotlight status — 2026-12-26
 
 Next rotation (all rotating cards): **2027-01-04**
-Next Cultural Pulse theme starts: **2026-12-26**
+Next Cultural Pulse theme starts: **2027-01-01**
 
 | Card | Subject | Movies | Series | New art |
 |---|---|---:|---:|:-:|
@@ -13,10 +13,10 @@ Next Cultural Pulse theme starts: **2026-12-26**
 | The Living Legend | James Stewart | 62 | 3 |  |
 | Retro Rewind | Golden Age Musicals | 91 | 0 |  |
 | Yerli Yıldız | Engin Akyürek | 5 | 12 |  |
-| The Cultural Pulse | Holiday Classics | 100 | 10 |  |
+| The Cultural Pulse | 2026 in Review | 95 | 72 | ✓ |
 | Fresh Out of Theaters | daily | 50 | 22 |  |
 | Box Office Champions | daily | 36 | 99 |  |
-| Certified Fresh & Must-See | daily | 57 | 49 |  |
+| Certified Fresh & Must-See | daily | 56 | 49 |  |
 
 ## Notes
 - **The Headliner**: TMDB person 16828 Chris Evans (Acting)
@@ -29,4 +29,4 @@ Next Cultural Pulse theme starts: **2026-12-26**
 - **The Living Legend**: TMDB person 854 James Stewart (Acting)
 - **Retro Rewind**: 1933–1968; keywords=-
 - **Yerli Yıldız**: TMDB person 1004806 Engin Akyürek (Acting)
-- **The Cultural Pulse**: keywords movie=207317|65|1991|1441 series=207317|65|1991|1441
+- **The Cultural Pulse**: keywords movie=- series=-
