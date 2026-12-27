@@ -11,9 +11,19 @@
    "title": "Alien Trespass (2009)"
   },
   {
-   "key": "tv:242933",
+   "key": "tv:94128",
    "signals": "title",
-   "title": "My Guardian Alien (2024)"
+   "title": "Love Love Alien (2016)"
+  },
+  {
+   "key": "tv:247316",
+   "signals": "title",
+   "title": "Wanda and the Alien (2014)"
+  },
+  {
+   "key": "tv:127118",
+   "signals": "title",
+   "title": "Mouse: The Predator (2021)"
   }
  ],
  "batman": [
@@ -21,20 +31,28 @@
    "key": "movie:21466",
    "signals": "title",
    "title": "Mera Naam Joker (1970)"
+  },
+  {
+   "key": "tv:84709",
+   "signals": "title",
+   "title": "Lady Joker (2013)"
   }
  ],
- "bond": [
+ "dc": [
   {
-   "key": "tv:283034",
+   "key": "tv:29955",
    "signals": "title",
-   "title": "Ceará contra 007 (1965)"
-  }
- ],
- "conjuring": [
+   "title": "Mutant Turtles: Superman Legend (1996)"
+  },
   {
-   "key": "movie:1712452",
+   "key": "tv:113163",
    "signals": "title",
-   "title": "Insidious Possession (2026)"
+   "title": "Locke the Superman: New World Command (1991)"
+  },
+  {
+   "key": "tv:86923",
+   "signals": "title",
+   "title": "SuperGirls (2016)"
   }
  ],
  "godzillakong": [
@@ -44,14 +62,14 @@
    "title": "A Countess from Hong Kong (1967)"
   },
   {
-   "key": "movie:21990",
+   "key": "tv:109047",
    "signals": "title",
-   "title": "The Man from Hong Kong (1975)"
+   "title": "Hong Kong Criminal Files (2006)"
   },
   {
-   "key": "tv:17456",
+   "key": "tv:234874",
    "signals": "title",
-   "title": "Ang Utol Kong Hoodlum (2011)"
+   "title": "From Hong Kong to Beijing (2023)"
   }
  ],
  "indiana": [
@@ -83,18 +101,23 @@
    "title": "Jurassic Shark (2012)"
   }
  ],
- "spiderman": [
-  {
-   "key": "tv:39026",
-   "signals": "title",
-   "title": "Wild Arms: Twilight Venom (1999)"
-  }
- ],
  "starwars": [
   {
    "key": "tv:61513",
    "signals": "title",
    "title": "LEGO Star Wars: The Yoda Chronicles (2013)"
+  }
+ ],
+ "terminator": [
+  {
+   "key": "movie:133360",
+   "signals": "title",
+   "title": "Alien Terminator (1996)"
+  },
+  {
+   "key": "tv:7148",
+   "signals": "title",
+   "title": "Mysterious Incredible Terminator (2008)"
   }
  ],
  "transformers": [
@@ -107,18 +130,6 @@
    "key": "tv:20469",
    "signals": "title",
    "title": "Transformers: Robots in Disguise (2000)"
-  },
-  {
-   "key": "tv:85521",
-   "signals": "title",
-   "title": "Transformers: Rescue Bots Academy (2018)"
-  }
- ],
- "xmen": [
-  {
-   "key": "tv:117657",
-   "signals": "title",
-   "title": "Astonishing X-Men (2009)"
   }
  ]
 }

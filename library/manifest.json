@@ -2384,6 +2384,21 @@
    ]
   },
   {
+   "type": "series",
+   "id": "lib-wizarding-series",
+   "name": "Wizarding World · Series",
+   "extra": [
+    {
+     "name": "search",
+     "isRequired": true
+    },
+    {
+     "name": "folder",
+     "isRequired": true
+    }
+   ]
+  },
+  {
    "type": "movie",
    "id": "lib-bond-sean-connery-george-lazenby",
    "name": "007 James Bond · Sean Connery & George Lazenby",
