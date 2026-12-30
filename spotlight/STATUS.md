@@ -1,4 +1,4 @@
-# Spotlight status — 2026-12-29
+# Spotlight status — 2026-12-30
 
 Next rotation (all rotating cards): **2027-01-04**
 Next Cultural Pulse theme starts: **2027-01-01**
@@ -14,8 +14,8 @@ Next Cultural Pulse theme starts: **2027-01-01**
 | Retro Rewind | Golden Age Musicals | 91 | 0 |  |
 | Yerli Yıldız | Engin Akyürek | 5 | 12 |  |
 | The Cultural Pulse | 2026 in Review | 98 | 73 |  |
-| Fresh Out of Theaters | daily | 50 | 19 |  |
-| Box Office Champions | daily | 38 | 99 |  |
+| Fresh Out of Theaters | daily | 50 | 18 |  |
+| Box Office Champions | daily | 37 | 99 |  |
 | Certified Fresh & Must-See | daily | 58 | 50 |  |
 
 ## Notes
@@ -30,7 +30,3 @@ Next Cultural Pulse theme starts: **2027-01-01**
 - **Retro Rewind**: 1933–1968; keywords=-
 - **Yerli Yıldız**: TMDB person 1004806 Engin Akyürek (Acting)
 - **The Cultural Pulse**: keywords movie=- series=-
-- headliner: added to the auto pool: Robert Downey Jr., Chris Evans, Tom Holland
-- visionary: added to the auto pool: Joe Russo, Anthony Russo, Destin Daniel Cretton
-- saga: added to the auto pool: The Avengers, Jumanji, Meet the Parents
-- yerli: added to the auto pool: Aybüke Pusat, Demet Özdemir, Nesrin Cavadzade
