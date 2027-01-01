@@ -1,7 +1,7 @@
-# Spotlight status — 2026-12-31
+# Spotlight status — 2027-01-01
 
 Next rotation (all rotating cards): **2027-01-04**
-Next Cultural Pulse theme starts: **2027-01-01**
+Next Cultural Pulse theme starts: **2027-01-20**
 
 | Card | Subject | Movies | Series | New art |
 |---|---|---:|---:|:-:|
@@ -15,7 +15,7 @@ Next Cultural Pulse theme starts: **2027-01-01**
 | Yerli Yıldız | Engin Akyürek | 5 | 12 |  |
 | The Cultural Pulse | 2026 in Review | 98 | 73 |  |
 | Fresh Out of Theaters | daily | 50 | 19 |  |
-| Box Office Champions | daily | 37 | 99 |  |
+| Box Office Champions | daily | 36 | 99 |  |
 | Certified Fresh & Must-See | daily | 58 | 50 |  |
 
 ## Notes
