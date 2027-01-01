@@ -1,0 +1,201 @@
+{
+ "date": "2027-01-01",
+ "picks": {
+  "Action & Adventure": [
+   [
+    280,
+    "Terminator 2: Judgment Day"
+   ],
+   [
+    24,
+    "Kill Bill: Vol. 1"
+   ],
+   [
+    245891,
+    "John Wick"
+   ]
+  ],
+  "Sci-Fi & Fantasy": [
+   [
+    105,
+    "Back to the Future"
+   ],
+   [
+    693134,
+    "Dune: Part Two"
+   ],
+   [
+    335984,
+    "Blade Runner 2049"
+   ]
+  ],
+  "Comedy": [
+   [
+    8699,
+    "Anchorman: The Legend of Ron Burgundy"
+   ],
+   [
+    115,
+    "The Big Lebowski"
+   ],
+   [
+    771,
+    "Home Alone"
+   ]
+  ],
+  "Animation": [
+   [
+    109445,
+    "Frozen"
+   ],
+   [
+    808,
+    "Shrek"
+   ],
+   [
+    8587,
+    "The Lion King"
+   ]
+  ],
+  "Drama": [
+   [
+    376867,
+    "Moonlight"
+   ],
+   [
+    13,
+    "Forrest Gump"
+   ],
+   [
+    550,
+    "Fight Club"
+   ]
+  ],
+  "Crime": [
+   [
+    103,
+    "Taxi Driver"
+   ],
+   [
+    680,
+    "Pulp Fiction"
+   ],
+   [
+    769,
+    "GoodFellas"
+   ]
+  ],
+  "Horror": [
+   [
+    138843,
+    "The Conjuring"
+   ],
+   [
+    346364,
+    "IT"
+   ],
+   [
+    9552,
+    "The Exorcist"
+   ]
+  ],
+  "Mystery & Thriller": [
+   [
+    567,
+    "Rear Window"
+   ],
+   [
+    807,
+    "Se7en"
+   ],
+   [
+    274,
+    "The Silence of the Lambs"
+   ]
+  ],
+  "Romance & Rom-Com": [
+   [
+    289,
+    "Casablanca"
+   ],
+   [
+    597,
+    "Titanic"
+   ],
+   [
+    11036,
+    "The Notebook"
+   ]
+  ],
+  "Superhero": [
+   [
+    297762,
+    "Wonder Woman"
+   ],
+   [
+    299534,
+    "Avengers: Endgame"
+   ],
+   [
+    557,
+    "Spider-Man"
+   ]
+  ],
+  "Martial Arts": [
+   [
+    1885,
+    "The Karate Kid"
+   ],
+   [
+    9461,
+    "Enter the Dragon"
+   ],
+   [
+    14756,
+    "Ip Man"
+   ]
+  ],
+  "History & War": [
+   [
+    855,
+    "Black Hawk Down"
+   ],
+   [
+    28,
+    "Apocalypse Now"
+   ],
+   [
+    600,
+    "Full Metal Jacket"
+   ]
+  ],
+  "Western": [
+   [
+    642,
+    "Butch Cassidy and the Sundance Kid"
+   ],
+   [
+    335,
+    "Once Upon a Time in the West"
+   ],
+   [
+    68718,
+    "Django Unchained"
+   ]
+  ],
+  "Stand-Up Comedy": [
+   [
+    13643,
+    "George Carlin: It's Bad for Ya!"
+   ],
+   [
+    15251,
+    "Eddie Murphy: Delirious"
+   ],
+   [
+    17159,
+    "Eddie Murphy Raw"
+   ]
+  ]
+ }
+}
