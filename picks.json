@@ -1,0 +1,145 @@
+{
+ "date": "2027-01-01",
+ "picks": {
+  "Feel-Good": [
+   [
+    212778,
+    "Chef"
+   ],
+   [
+    116745,
+    "The Secret Life of Walter Mitty"
+   ],
+   [
+    773,
+    "Little Miss Sunshine"
+   ]
+  ],
+  "Cozy & Comforting": [
+   [
+    9489,
+    "You've Got Mail"
+   ],
+   [
+    1581,
+    "The Holiday"
+   ],
+   [
+    122906,
+    "About Time"
+   ]
+  ],
+  "Adrenaline Rush": [
+   [
+    9799,
+    "The Fast and the Furious"
+   ],
+   [
+    1637,
+    "Speed"
+   ],
+   [
+    339403,
+    "Baby Driver"
+   ]
+  ],
+  "Epic & Sweeping": [
+   [
+    9361,
+    "The Last of the Mohicans"
+   ],
+   [
+    197,
+    "Braveheart"
+   ],
+   [
+    665,
+    "Ben-Hur"
+   ]
+  ],
+  "Mind-Bending": [
+   [
+    492,
+    "Being John Malkovich"
+   ],
+   [
+    77,
+    "Memento"
+   ],
+   [
+    329865,
+    "Arrival"
+   ]
+  ],
+  "Slow Burn": [
+   [
+    97370,
+    "Under the Skin"
+   ],
+   [
+    64690,
+    "Drive"
+   ],
+   [
+    273481,
+    "Sicario"
+   ]
+  ],
+  "Dark & Gritty": [
+   [
+    187,
+    "Sin City"
+   ],
+   [
+    2034,
+    "Training Day"
+   ],
+   [
+    9693,
+    "Children of Men"
+   ]
+  ],
+  "Spooky & Creepy": [
+   [
+    310131,
+    "The Witch"
+   ],
+   [
+    1091,
+    "The Thing"
+   ],
+   [
+    242224,
+    "The Babadook"
+   ]
+  ],
+  "Tearjerkers": [
+   [
+    142,
+    "Brokeback Mountain"
+   ],
+   [
+    424,
+    "Schindler's List"
+   ],
+   [
+    14306,
+    "Marley & Me"
+   ]
+  ],
+  "80s & 90s Vibes": [
+   [
+    2108,
+    "The Breakfast Club"
+   ],
+   [
+    601,
+    "E.T. the Extra-Terrestrial"
+   ],
+   [
+    620,
+    "Ghostbusters"
+   ]
+  ]
+ }
+}
