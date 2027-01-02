@@ -1,4 +1,4 @@
-# Spotlight status — 2027-01-01
+# Spotlight status — 2027-01-02
 
 Next rotation (all rotating cards): **2027-01-04**
 Next Cultural Pulse theme starts: **2027-01-20**
@@ -14,7 +14,7 @@ Next Cultural Pulse theme starts: **2027-01-20**
 | Retro Rewind | Golden Age Musicals | 91 | 0 |  |
 | Yerli Yıldız | Engin Akyürek | 5 | 12 |  |
 | The Cultural Pulse | 2026 in Review | 98 | 73 |  |
-| Fresh Out of Theaters | daily | 50 | 19 |  |
+| Fresh Out of Theaters | daily | 50 | 21 |  |
 | Box Office Champions | daily | 36 | 99 |  |
 | Certified Fresh & Must-See | daily | 58 | 50 |  |
 
